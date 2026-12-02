@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 02 Dec 2026 02:40:17 GMT
+! Last modified: Wed, 02 Dec 2026 07:59:37 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.16.82
+!   - Version: 2.1.16.85
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202610011010
@@ -91485,7 +91485,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||api.lingx.top^
 ||app.analyzza.com^
 ||app.cdnproxy1.top^
-||app.heartbeat.chat^
 ||app.ownmailserver.com^
 ||app.tandra.uk^
 ||app.telledit.com^
@@ -439821,6 +439820,11 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||southwindairlines.com/*/App.DTO.Telemetry.
+||edreams.com.tr/marketing-channel/v*/track|
+||edreams.com.tr/frontend-home/service/jslogger/log|
+||imeicheck.com/front/js/analytics-core.min.js
+||stuff.co.nz/otel/
 ||otel-collector.lo.lenta.tech^
 friday.kodansha.co.jp###main-contents > section[class$="_recommended"]
 ||gayxnow.com/player/stats/?embed=
