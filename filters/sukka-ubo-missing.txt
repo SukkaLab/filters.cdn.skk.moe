@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 03 Dec 2026 00:34:40 GMT
+! Last modified: Thu, 03 Dec 2026 07:29:26 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.16.89
+!   - Version: 2.1.16.92
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202610011010
@@ -239,7 +239,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||anakhoki168.com^
 ||bbzyk.lol^
 ||cdiscount.top^
-||gostat.com^
 ||herogrid.com^
 ||huangpianhs.top^
 ||infonest.top^
@@ -286,7 +285,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||qlash.in^
 ||qqcyhtl.buzz^
 ||rfvhxb5.com^
-||sesehj110.sbs^
 ||shidazuqiuappwangzhan.com^
 ||superonex.buzz^
 ||swwtj3.cyou^
@@ -374,7 +372,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||logws*.ati-host.net^
 ||rum.catchmetrics.io^
 ||mradx.net^
-||lkqivtsnfvriw.website^
 ||reportmyads.com^$3p
 ||pcx-events.revbox.co^
 ||opecloud.com^
@@ -843,7 +840,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||view.adjust.com^
 ||engagements.appsflyer.com^
 ||pageview.click^$3p
-||viaklera.com^$3p
 ||pixel-*.convertagain.net^
 ||app.kuvio.io^
 ||data.media-lab.ai^
@@ -858,7 +854,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||sumatra.ai^$3p
 ||insights-mxp.coursecareers.com^
 ||api.sprig.com^
-||scmn0di.com^$3p
 ||cdn.defractal.com^
 ||api.publytics.net^$3p
 ||shoelace.com^$3p
@@ -879,7 +874,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||dmp-one.ru^$3p
 ||reitingi.lv^$3p
 ||tracker.insurads.com^
-||ziwelatum.com^
 ||merchant-center-analytics.goog^
 ||ssevt.com^$3p
 ||lahar.com.br^$3p
@@ -973,7 +967,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||analysis.wangtwothree.com^$3p
 ||analytics.trovit.com^
 ||us.tags.newscgp.com^
-||mpraven.org^
 ||smatr.net^
 ||meet-buddy.com^
 ||emlsend.com^$3p
@@ -1074,7 +1067,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||02ip.ru^$3p
 ||ezstat.ru^$3p
 ||iplogger.cn^$3p
-||futureup.ru^
 ||ganalytics.live^$3p
 ||analytics-cdiscount.com^
 ||hotjar.io^$3p
@@ -1086,7 +1078,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||odtrtadl.com^
 ||mediago.io^$3p
 ||cra.hum.works^$3p
-||log.trackingio.com^
 ||google-analytics.com^
 ||iad.anm.co.uk^
 ||cdn.pranmcpkx.com^
@@ -1096,7 +1087,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ztrck.me^
 ||offer-go.com^$3p
 ||px*.mediahills.ru^
-||sdk.conscent.in^$3p
 ||tpstelemetry.tencent.com^
 ||humanz.com^$3p
 ||hatmiso.net^$3p
@@ -1120,7 +1110,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||analytics.dap-networks.de^
 ||withcabin.com^$3p
 ||pixel.ipinfo.io^
-||f4cebacks.com^
 ||serveipqs.com^$3p
 ||insights-collector.newrelic.com^
 ||analytics.126.net^
@@ -1131,7 +1120,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||rtc.dymatrix.cloud^
 ||tracking.shaadi.com^
 ||tdbc.redgalaxy.com^$3p
-||t.c-rtb.com^
 ||testingmetriksbre.ru^$3p
 ||bb8.aotter.net^
 ||dmkt.point-ad-game.com^
@@ -1248,7 +1236,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||t.trsbf.com^
 ||t.powerreviews.com^$3p
 ||analytics*.prezly.com^
-||gapp1.com^
 ||dynatrace-managed.com^
 ||cdn.reproio.com^
 ||init.blackcrow.ai^
@@ -1295,7 +1282,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||data.digitalks.az^$3p
 ||track.nopaperforms.com^$3p
 ||track.91app.io^$3p
-||track.stat.pet^$3p
 ||cdn.teleportapi.com^$3p
 ||fouanalytics.com^$3p
 ||analitits.com^$3p
@@ -1346,7 +1332,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||vizzit.se^$3p
 ||analytics.tiendaenoferta.com^$3p
 ||pecukirom.com^$3p
-||more-data.ru^$3p
 ||cdn.sophi.io^$3p
 ||analytics.churnzero.net^
 ||trk.reclameaqui.com.br^
@@ -1418,10 +1403,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||toru0vane.com^$3p
 ||trck.linkster.co^$3p
 ||myvisitors.se^$3p
-||mp3king.club^$3p
 ||enhencer.com^$3p
 ||pxaction.com^$3p
-||thequin.ai^$3p
 ||ajur.info^$3p
 ||clicks.h.hepsiburada.com^$3p
 ||eu.spgo.io^
@@ -1478,7 +1461,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||microanalytics.io^$3p
 ||fastly-insights.com^$3p
 ||mm.actionlink.jp^
-||wtstats.ro^$3p
 ||sync.bumlam.com^$3p
 ||static.user-red.com^
 ||b0e8.com^$3p
@@ -1553,7 +1535,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||cli2020.com^$3p
 ||logger.co.kr^$3p
 ||t.afi-b.com^$3p
-||newrrb.bid^$3p
 ||plavxml.com^$3p
 ||socketviking.net^$3p
 ||analytics.omniscientai.com^$3p
@@ -1600,7 +1581,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||analytics.sitewit.com^$3p
 ||ecomm.events^$3p
 ||vercel-insights.com^$3p
-||nave.foone.com.br^$3p
 ||cdn-ra.rockcontent.com^$3p
 ||ra.rockcontent.com^$3p
 ||spnx.jp^$3p
@@ -1696,11 +1676,9 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||event.getblue.io^$3p
 ||docodoco.jp^$3p
 ||mieru-ca.com^$3p
-||uc.xddi.ru^$3p
 ||m-metrics.capitalone.com^
 ||mon-va.byteoversea.com^$3p
 ||stat.wioau.com^$3p
-||los.2hisnd.com^$3p
 ||wh.giftd.tech^
 ||click.vgnett.no^
 ||datadoghq-browser-agent.com^$3p
@@ -1741,7 +1719,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||hit.acstat.com^
 ||code.acstat.com^
 ||intelligenceretarget.com^$3p
-||stpmgo.com^$3p
 ||stats*.videonow.ru^
 ||growthrx.in^$3p
 ||clickcease.com^$3p
@@ -1763,7 +1740,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||baikalize.com^$3p
 ||relevant-digital.com^$3p
 ||exitbee.com^$3p
-||statafun.ru^$3p
 ||sc.lfeeder.com^$3p
 ||tr.lfeeder.com^$3p
 ||pxf.io^$image,script,3p
@@ -1776,7 +1752,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tagmanager.alright.network^$3p
 ||statad.ru^$3p
 ||tattle.api.osano.com^
-||nta1vb6cdlrl.com^$3p
 ||js.passaro-de-fogo.biz^$3p
 ||mediams.mb.softbank.jp^$3p
 ||js.monetize-ssp.com^$3p
@@ -1808,7 +1783,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||c.plerdy.com^
 ||tracker.plerdy.com^
 ||wtag.estlier.net^$3p
-||ulclick.ru^$3p
 ||phoenix-widget.com^$3p
 ||collector.getyourguide.com^$3p
 ||amunx.de^$3p
@@ -1843,8 +1817,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||stats2.agilecrm.com^$3p
 ||dmzls.safe-installation.com^$3p
 ||pixel.safe-installation.com^$3p
-||troubledtail.com^$3p
-||spellsalsa.com^$3p
 ||hits-i.iubenda.com^
 ||lk.vectoranalytics.ru^$3p
 ||track.saygames.io^
@@ -1917,7 +1889,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||votetoda.com^$3p
 ||promclickapp.biz^$3p
 ||count.nuanyuehanxing.com^
-||itrustzone.site^$3p
 ||dable.io^$3p
 ||distiltag.com^$3p
 ||deep.bi^$3p
@@ -1932,16 +1903,12 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||admon.pro^$3p
 ||stats.mos.ru^$3p
 ||px.staticfiles.at^$3p
-||wapempire.com^$3p
-||ulogin-stats.ru^$3p
 ||stat.enter-system.com^$3p
 ||experianmarketingservices.digital^$3p
 ||voluumtlkrnarketing.com^$3p
 ||liod1ours.com^$3p
 ||treasuredata.com^$3p
 ||ladsp.com^$3p
-||pymx5.com^$3p
-||ubiquitousyard.com^$3p
 ||conductrics.com^$3p
 ||zorosrv.com$3p
 ||api.cazamba.com^$3p
@@ -1951,7 +1918,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||sb.voicefive.com^
 ||mrb.upapi.net^$3p
 ||analytics*.clickdimensions.com^
-||pngme.ru^$3p
 ||qoopler.ru^$3p
 ||s.clicktex.ru^$3p
 ||app.shoptarget.com.br^$3p
@@ -2029,7 +1995,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||giraff.io^$3p
 ||leadboxer.com^$3p
 ||rigelink.com^$3p
-||roosterfirework.com^$3p
 ||ztsrv.com^$3p
 ||getsmartlook.com^$3p
 ||monkeytracker.cz^$3p
@@ -2059,7 +2024,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ymetrica.com^$3p
 ||dep-x.com^$3p
 ||quantcount.com^
-||szsmtk.com^$3p
 ||phywi.org^$3p
 ||doomna.com^$3p
 ||adblockanalytics.com^$3p
@@ -2078,9 +2042,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||gft2.de^$3p
 ||srvtrck.com^$3p
 ||geoplugin.net^
-||ktrackdata.com^
 ||tda.io^$3p
-||statpipe.ru^$3p
 ||luxupcdnc.com^$3p
 ||connexity.net^
 ||bizrate.com^
@@ -2599,7 +2561,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||engine64.com^$3p
 ||enhance.com^$3p
 ||enquisite.com^$3p
-||eperfectdata.com^$3p
 ||epitrack.com^$3p
 ||eproof.com^$3p
 ||eps-analyzer.de^$3p
@@ -2637,12 +2598,10 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||exelator.com^$3p
 ||exitmonitor.com^$3p
 ||exovueplatform.com^$3p
-||explore-123.com^$3p
 ||exposebox.com^$3p
 ||extole.com^$3p
 ||extreme-dm.com^$3p
 ||extremetracking.com^$3p
-||extstat.info^$3p
 ||eyein.com^$3p
 ||eyeota.net^$3p
 ||ezakus.net^$3p
@@ -2666,7 +2625,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||fishhoo.com^$3p
 ||metrics*.fitanalytics.com^$3p
 ||fixcounter.com^$3p
-||fixwap.net^$3p
 ||flagcounter.com^$3p
 ||flash-counter.com^$3p
 ||flcounter.com^$3p
@@ -2695,7 +2653,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||free-counter.com^$3p
 ||free-counters.co.uk^$3p
 ||free-counters.net^$3p
-||free-website-hit-counters.com^$3p
 ||freebloghitcounter.com^$3p
 ||freecounter.it^$3p
 ||freecountercode.com^$3p
@@ -2723,7 +2680,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||fusestats.com^$3p
 ||fuziontech.net^$3p
 ||fyreball.com^$3p
-||gacela.eu^$3p
 ||gallupnet.fi^$3p
 ||gaug.es^$3p
 ||gbotvisit.com^$3p
@@ -2879,7 +2835,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||insitemetrics.com^$3p
 ||inspectlet.com^$3p
 ||instore.biz^$3p
-||intarget.ru^$3p
 ||intelli-direct.com^$3p
 ||intelliad.de^$3p
 ||intelligencefocus.com^$3p
@@ -2922,7 +2877,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ivcbrasil.org.br^$3p
 ||ivwbox.de^$3p
 ||iwebtrack.com^$3p
-||iwstats.com^$3p
 ||iyi.net^$3p
 ||izea.com^$3p
 ||izearanks.com^$3p
@@ -2930,7 +2884,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||jiankongbao.com^$3p
 ||jirafe.com^$3p
 ||js.medi-8.net^$3p
-||jscounter.com^$3p
 ||jstracker.com^$3p
 ||junbi-tracker.com^$3p
 ||justuno.com^$3p
@@ -2998,7 +2951,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||logxp.ru^$3p
 ||logz.ru^$3p
 ||lookery.com^$3p
-||lookit.cz^$3p
 ||lookmy.info^$3p
 ||loopfuse.net^$3p
 ||lopley.com^$3p
@@ -3058,7 +3010,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||mercent.com^$3p
 ||metalyzer.com^$3p
 ||meteorsolutions.com^$3p
-||metricsdirect.com^$3p
 ||mezzobit.com^$3p
 ||micodigo.com^$3p
 ||microcounter.de^$3p
@@ -3075,7 +3026,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||mmccint.com^$3p
 ||mmstat.com^$3p
 ||mmtro.com^$3p
-||mobalyzer.net^$3p
 ||mobylog.jp^$3p
 ||mochibot.com^$3p
 ||mokuz.ru^$3p
@@ -3114,7 +3064,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||mypagerank.net^$3p
 ||myreferer.com^$3p
 ||myseostats.com^$3p
-||mysitetraffic.net^$3p
 ||mysocialpixel.com^$3p
 ||mystat-in.net^$3p
 ||mystat.hu^$3p
@@ -3138,7 +3087,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||naytev.com^$3p
 ||ncom.dk^$3p
 ||ndg.io^$3p
-||neatstats.com^$3p
 ||nedstatbasic.net^$3p
 ||net-filter.com^$3p
 ||netaffiliation.com^$script,3p
@@ -3148,7 +3096,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||netclickstats.com^$3p
 ||netcounter.de^$3p
 ||netdebit-counter.de^$3p
-||netflame.cc^$3p
 ||netgraviton.net^$3p
 ||netminers.dk^$3p
 ||netmining.com^$3p
@@ -3164,7 +3111,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||nextstat.com^$3p
 ||ngacm.com^$3p
 ||ngastatic.com^$3p
-||ngmco.net^$3p
 ||nik.io^$3p
 ||ninestats.com^$3p
 ||noowho.com^$3p
@@ -3256,7 +3202,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||perion.com^$3p
 ||permutive.com^$3p
 ||persianstat.com^$3p
-||persianstat.ir^$3p
 ||personyze.com^$3p
 ||phonalytics.com^$3p
 ||phone-analytics.com^$3p
@@ -3270,7 +3215,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||pixanalytics.com^$3p
 ||pixel.ad^$3p
 ||pixeleze.com^$3p
-||pixelinteractivemedia.com^$3p
 ||pixelrevenue.com^$3p
 ||piximedia.com^$3p
 ||pjatr.com^$3p
@@ -3350,7 +3294,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||rankinteractive.com^$3p
 ||ranklink.de^$3p
 ||rapidcounter.com^$3p
-||rapidstats.net^$3p
 ||rapidtrk.net^$3p
 ||rating.in^$3p
 ||rcounter.rambler.ru^
@@ -3366,10 +3309,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||recoset.com^$3p
 ||redcounter.net^$3p
 ||redistats.com^$3p
-||redstatcounter.com^$3p
 ||reedbusiness.net^$3p
 ||referer.org^$3p
-||referforex.com^$3p
 ||refersion.com^$3p
 ||refinedads.com^$3p
 ||relap.io^$3p
@@ -3408,7 +3349,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||rollingcounters.com^$3p
 ||royalcount.de^$3p
 ||rqtrk.eu^$3p
-||rs0.co.uk^$3p
 ||rs6.net^$3p
 ||rtoaster.jp^$3p
 ||rtrk.co.nz^$3p
@@ -3439,7 +3379,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||sddan.com^$3p
 ||searchfeed.com^$3p
 ||searchignite.com^$3p
-||searchplow.com^$3p
 ||securepaths.com^$3p
 ||securestudies.com^$3p
 ||sedotracker.com^$3p
@@ -3460,7 +3399,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||seomonitor.ro^$3p
 ||seomoz.org^$3p
 ||seoparts.net^$3p
-||sepyra.com^$3p
 ||serious-partners.com^$3p
 ||servedbyopenx.com^$3p
 ||servestats.com^$3p
@@ -3512,8 +3450,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||smarterhq.io^$3p
 ||smarterremarketer.net^$3p
 ||smartracker.net^$3p
-||smartzonessva.com^$3p
-||smileyhost.net^$3p
 ||smrtlnks.com^$3p
 ||sniperlog.ru^$3p
 ||sniphub.com^$3p
@@ -3557,8 +3493,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||statdb.pressflex.com^$3p
 ||stathat.com^$3p
 ||stathound.com^$3p
-||statistiche-free.com^$3p
-||statistiche-web.com^$3p
 ||statistiche.it^$3p
 ||statistichegratis.net^$3p
 ||statistik-gallup.net^$3p
@@ -3579,14 +3513,12 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||statsrely.com^$3p
 ||statssheet.com^$3p
 ||statsw.com^$3p
-||stattooz.com^$3p
 ||stattrax.com^$3p
 ||statun.com^$3p
 ||statuncore.com^$3p
 ||statuscake.com^$3p
 ||stealth.nl^$3p
 ||steelhousemedia.com^$3p
-||stellaservice.com^$3p
 ||stippleit.com^$3p
 ||stormcontainertag.com^$3p
 ||stormiq.com^$3p
@@ -3636,7 +3568,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||theadex.com^
 ||thebestlinks.com^$3p
 ||thecounter.com^$3p
-||thesearchagency.net^$3p
 ||thestat.net^$3p
 ||thetrafficstat.net^
 ||tinycounter.com^$3p
@@ -3664,7 +3595,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||topofblogs.com^$3p
 ||topstat.com^$3p
 ||torbit.com^$3p
-||toro-tags.com^$3p
 ||touchclarity.com^$3p
 ||tovery.net^$3p
 ||trace-2000.com^$3p
@@ -3693,7 +3623,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||trafficmaxx.de^$3p
 ||trafficregenerator.com^$3p
 ||trafic.ro^$3p
-||trafikkfondet.no^$3p
 ||trafit.com^$3p
 ||trafix.ro^$3p
 ||trail-web.com^$3p
@@ -3706,7 +3635,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tru.am^$3p
 ||truehits.in.th^$3p
 ||truehits.net^$3p
-||tscounter.com^$3p
 ||tsk4.com^$3p
 ||tsk5.com^$3p
 ||turn.com^$3p
@@ -3783,7 +3711,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||vizu.com^$3p
 ||vizury.com^$3p
 ||vmmpxl.com^$3p
-||vmweb.net^$3p
 ||voicefive.com^$3p
 ||votistics.com^$3p
 ||vtracker.net^$3p
@@ -3806,7 +3733,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||c.webengage.com^
 ||z.webengage.com^
 ||webest.info^$3p
-||webflowmetrics.com^$3p
 ||webforensics.co.uk^$3p
 ||webgains.com^$3p
 ||webglstats.com^$3p
@@ -3864,7 +3790,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||wowanalytics.co.uk^$3p
 ||wpdstat.com^$3p
 ||wrating.com^$3p
-||wstatslive.com^$3p
 ||wt-eu02.net^$3p
 ||wt-safetag.com^$3p
 ||wtp101.com^$3p
@@ -3883,14 +3808,12 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||xhit.com^$3p
 ||xplosion.de^
 ||xtractor.no^$3p
-||xtremline.com^$3p
 ||xxxcounter.com^$3p
 ||x.clearbit.com^$3p
 ||x.clearbitjs.com^$3p
 ||y-track.com^$3p
 ||yadro.ru^
 ||yamanoha.com^$3p
-||yaudience.com^$3p
 ||ybotvisit.com^$3p
 ||yellowbrix.com^$3p
 ||yieldbot.com^$3p
@@ -3918,10 +3841,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||visilabs.com^$3p
 ||visilabs.net^$3p
 /grabify.link\/[0-9A-Z]{6,8}$/$domain=grabify.link,all
-||location.cyou^$all
 ||mymap.icu^$all
-||mymap.quest^$all
-||map-s.online^$all
 ||crypto-o.click^$all
 ||cryp-o.online^$all
 ||account.beauty^$all
@@ -3938,19 +3858,14 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||fortnitechat.site^$all
 ||gamergirl.pro^$all
 ||gamingfun.me^$all
-||headshot.monster^$all
 ||imagehost.pics^$all
 ||imghost.pics^$all
 ||joinmy.site^$all
 ||myprivate.pics^$all
-||noodshare.pics^$all
 ||photovault.pics^$all
-||pichost.pics^$all
-||picshost.pics^$all
 ||screenshare.pics^$all
 ||screenshot.best^$all
 ||shhh.lol^$all
-||shrekis.life^$all
 ||stopify.co^$all
 ||toldyouso.lol^$all
 ||yourblocksite.com^
@@ -92230,7 +92145,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||stats.attably.com^
 ||stats.audiophora.com^
 ||stats.avalu.se^
-||stats.aviaeuro.com^
 ||stats.avisboost.ch^
 ||stats.avv.nu^
 ||stats.awaclik.com^
@@ -92381,7 +92295,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||stats.sakhatyla.online^
 ||stats.saudadeisland.com^
 ||stats.sgdinternal.com^
-||stats.shiftfed.com^
 ||stats.simpleracer.io^
 ||stats.sjalvskattning.se^
 ||stats.steelclerk.com^
@@ -92451,9 +92364,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||t.scaled.llc^
 ||t.shoelace.run^
 ||t.specofrecord.org^
-||t01.capcutapp.top^
 ||t01.dramawave.app^
-||t01.pinedramaapk.com^
 ||technik.designheit.ch^
 ||think.ugc.ink^
 ||thongke.chamvn.site^
@@ -92617,7 +92528,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||webstats.kreiszeitung-wochenblatt.de^
 ||webstats.neuechanceberlin.de^
 ||webstats.polisen.se^
-||youguess.stdseek.com^
 ||ip-info.ff.avast.com^
 ||ncc.avast.com^
 ||ipm-provider.ff.avast.com^
@@ -93451,7 +93361,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||stats.onekivo.com^
 ||stats.openn.io^
 ||stats.openvalence.org^
-||stats.overhyped.pro^
 ||stats.peppers.work^
 ||stats.planningledger.com^
 ||stats.playedout.co.uk^
@@ -93501,7 +93410,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||t.calven.ai^
 ||t.campercan.net^
 ||t.canvasdiscount.com^
-||t.casatocolombo.com^
 ||t.gutsy.so^
 ||t.kasuwa.de^
 ||t.korio.fr^
@@ -93636,7 +93544,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||apm.volccdn.com^
 ||apmplus.volces.com^
 ||evs.segwww.incident.io^
-||nao.kagane.to^
 ||users.vidy.st^$3p
 ||beam.telegram.hr^
 ||tracker.telegram.hr^
@@ -94173,7 +94080,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||t.danielwellington.com^
 ||analytics.emforce.co.kr^
 ||e.aimerce.ai^
-||j0v36abmdj.execute-api.us-east-1.amazonaws.com^
 ||lumberjack-metrics.razorpay.com^
 ||statistics-collector-api.listglobally.com^
 prd.api.bleacherreport.com^
@@ -94251,7 +94157,6 @@ prd.api.bleacherreport.com^
 ||tagging.on-route.nl^
 ||tagging.plissehordeurenwebshop.nl^
 ||tagging.poederbaas.com^
-||tagging.pu.nl^
 ||tagging.qminder.com^
 ||tagging.rentwereld.nl^
 ||tagging.rodimedia.nl^
@@ -94422,7 +94327,6 @@ prd.api.bleacherreport.com^
 ||telemetry.zoom.us^
 ||agi-static.indiatimes.com^
 ||fail.adr.ec^
-||t.adii.se^
 ||s.bunkr.ru^
 ||mst.rnd.de^
 ||cza*.crazygames.com^
@@ -94454,7 +94358,6 @@ prd.api.bleacherreport.com^
 ||l.ouest-france.fr^
 ||counter.best-hit.tv^
 ||analytics-op.streak.ninja^
-||track.streak.ninja^
 ||msite.baidu.com^
 ||analitik.pendik.bel.tr^
 ||analytics-api.sconto.cz^
@@ -94592,7 +94495,6 @@ prd.api.bleacherreport.com^
 ||y.one.impact-ad.jp^
 ||analytics.languagetoolplus.com^
 ||log.classting.com^
-||hoxha.nieuwspaal.network^
 ||aclog.itmedia.co.jp^
 ||fc.itmedia.co.jp^
 ||log.jd.com^
@@ -94803,7 +94705,6 @@ prd.api.bleacherreport.com^
 ||webtracking.fe.union-investment.de^
 ||track.17goforward.com^
 ||analytics.starlink.com^
-||st-5cva8vttppvjafpc7jvj.kodik.biz^
 ||tracking.overwolf.com^
 ||d3-umami.up.railway.app^
 ||snoop.minecraft.net^
@@ -94853,7 +94754,6 @@ prd.api.bleacherreport.com^
 ||weblog.woowa.in^
 ||pra.praxis.nl^
 ||tracker.samplicio.us^
-||visit.xchina.pics^
 ||analytics.bauermedia.sk^
 ||ads-dmp-collect.*.karrotmarket.com^
 ||uplog.inews.qq.com^
@@ -94955,7 +94855,6 @@ prd.api.bleacherreport.com^
 ||log.bandi.so^
 ||ana.bandi.so^
 ||weblog.dema.mil.kr^
-||stats.seotraff.team^
 ||stats.landingi.com^
 ||trek.powtoon.com^
 ||analytics.ngs55.ru^
@@ -94972,7 +94871,6 @@ prd.api.bleacherreport.com^
 ||metrics.biletino.com^
 ||ef.fanatical.com^
 ||metricus.artlebedev.ru^
-||o365diagtelemetry.trafficmanager.net^
 ||api.axept.io^
 ||log.ohou.se^
 ||d2cmqkwo8rxlr9.cloudfront.net^
@@ -95329,7 +95227,6 @@ prd.api.bleacherreport.com^
 ||event.chitai-gorod.ru^
 ||event.condenastdigital.com^
 ||event.impression-neo.naver.com^
-||event.scimo.io^
 ||eventapi.sooplive.com^
 ||eventlogger.soundcloud.com^
 ||events-api*.outfit7.com^
@@ -95752,7 +95649,6 @@ prd.api.bleacherreport.com^
 ||stat.alibaba.com^
 ||stat.alloha.tv^
 ||stat.botdetector.ru^
-||stat.clickfrog.ru^
 ||stat.dealtime.com^
 ||stat.download.xunlei.com^
 ||stat.kbs.co.kr^
@@ -95819,7 +95715,6 @@ prd.api.bleacherreport.com^
 ||style.onvz.nl^
 ||swa.metro.co.uk^
 ||sync.1dmp.io^
-||sync.morgdm.ru^
 ||t-ak.hulu.com^
 ||t.451.io^
 ||t.arianelab.com^
@@ -95907,7 +95802,6 @@ prd.api.bleacherreport.com^
 ||track.pushbullet.com^
 ||track.realtimeboard.com^
 ||track.slideshare.net^
-||track.tcppu.com^
 ||track.tenjin.io^
 ||track.tooplay.com^
 ||track.tproger.ru^
@@ -442783,7 +442677,6 @@ m4ex.com##.plugin-counter
 ||uta-net.com/res/getreco.php
 ||plug.it/iplug/js/lib/iol/analytics/
 ||v*.astar.bz/*/ping.gif
-||rtb.wedeo.ru/track?
 ||sbazar.cz/*/hit|$xhr
 ||diarioregistrado.com/api/v*/analytics
 ||adtonos.com/atr/*/px.gif
@@ -445389,7 +445282,6 @@ dlsdk.appsflyer.com^
 ||co.vaicore.site^
 ||co.vaicore.xyz^
 ||int.akisinn.info^
-||int.akisinn.me^
 ||int.akisinn.site^
 ||int.dewrain.life^
 ||int.dewrain.site^
@@ -445397,7 +445289,6 @@ dlsdk.appsflyer.com^
 ||int.vaicore.site^
 ||int.vaicore.store^
 ||int.vaicore.xyz^
-||int.vlancaa.site^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
 ||appmetrica.sovcombank.ru^
@@ -445560,7 +445451,6 @@ dlsdk.appsflyer.com^
 ||track-*.hungrypanda.co^
 ||trace-*.hungrypanda.co^
 ||ihmonitor.luckincoffee.us^
-||use-trk.monetune.com^
 ||collector-*.perimeterx.net^
 ||unisdk.proxima.nie.easebar.com^
 ||ingest.m2catalyst.com^
@@ -445577,7 +445467,6 @@ dlsdk.appsflyer.com^
 ||cpatrk.net^
 ||live.ravelin.click^
 ||perseus-productanalytics.deliveryhero.net^
-||stat.apfgexfusion.com^
 ||event.bigkeyboardeasyphone.com^
 ||events-api.lyrebirdstudio.net^
 ||log.pdfbookeditor.live^
@@ -445615,7 +445504,6 @@ dlsdk.appsflyer.com^
 ||stats.*.rongnav.com^
 ||log.wigoliv.work^
 ||tracking.affattr.com^
-||log.suddenclean.com^
 ||infinario.com^
 ||log.phonefreshfix.live^
 ||log-mediation.easemobi.net^
@@ -445777,7 +445665,6 @@ d4?appid*type*
 ||103.41.167.237/v2/resolv?host=
 ||logs.nebulahoroscope.com^
 ||braveglobal.tv^
-||mssdk-boot.cpacutapi.com^
 ||collect.ureca-lab.com^
 ||api.abcsinsights.com^
 ||issuepcdn.freeterabox.com/issue/terabox/TeraBox_cdn_resource\pic\video_accelerate_guide_new.gif
@@ -445872,13 +445759,11 @@ d4?appid*type*
 ||atsod.launch.liveramp.com^
 ||ads-image.production-public.tubi.io^
 ||user-signals.production-public.tubi.io^
-||mob2.healthtrackergroup.com^
 ||insights-categorizer-noneu.truecaller.com^
 ||event-dot-learning-piano.appspot.com^
 ||log.cleanertoolboxonline.live^
 ||amplitude.life360.com^
 ||events.swiftlycontent.net^
-||log.cleandesigner.live^
 ||mob2.healthapplines.com^
 ||client-telemetry.hingeprod.net^
 ||event.karrotmarket.com^
@@ -445896,7 +445781,6 @@ d4?appid*type*
 ||analytics.wildlifestudios.com^
 ||opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io^
 ||app-analytics-services.com^
-||sg.log.ulivetv.net^
 ||events.funnelish.com^
 ||analytics.starmakerstudios.com^
 ||track.starmakerstudios.com^
@@ -445924,8 +445808,6 @@ d4?appid*type*
 ||sdk-monitoring.ogury.co^
 ||tracker.srta.spectrum.com^
 ||analytics.nianticlabs.com^
-||tracker.ulivetv.net^
-||trackernew.ulivetv.net^
 ||gamestats.easybrain.com^
 ||am.yahoo.co.jp^
 ||b99.yahoo.co.jp^
@@ -445944,7 +445826,6 @@ d4?appid*type*
 ||tracking.viewlift.com^
 ||events.prd.api.discomax.com^
 ||analytics-gateway.delta.dp.lightricks.com^
-||log.bloodsugars.live^
 ||logservice1.dbankcloud.cn^
 ||open.oneplus.net^
 ||log.espn.com^
@@ -446233,10 +446114,7 @@ d4?appid*type*
 ||mobileapptracking.com^
 ||mobile.bigfishgames.com/telemetry/
 ||ilyonanalytics.herokuapp.com^
-||sdk.stats-locations.com^
 ||config.safedk.com^
-||elephantdata.net^
-||sdks.stats-locations.com^
 ||ploy.batmobi.net^
 ||an.batmobi.net^
 ||analytics.any.do^
