@@ -1,5 +1,5 @@
 ! Title: [sukka] Sukka Collections Combined
-! Last modified: Fri, 04 Dec 2026 22:00:10 GMT
+! Last modified: Sat, 05 Dec 2026 01:04:56 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -18,10 +18,10 @@
 !   - URL: https://cdn.jsdelivr.net/gh/easylist/easylist@master/custom-lists/youtube-whatdoyoulikedoforfun.txt
 ! * Adblock Warning Removal List
 !   - URL: https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
-!   - Version: 202612042152
+!   - Version: 202612050052
 !   - Homepage: https://github.com/easylist/antiadblockfilters
 !   - Licence: https://easylist.to/pages/licence.html
-!   - Last modified: 04 Dec 2026 21:52 UTC
+!   - Last modified: 05 Dec 2026 00:52 UTC
 ! * BarbBlock
 !   - URL: https://paulgb.github.io/BarbBlock/blacklists/ublock-origin.txt
 !   - Homepage: https://paulgb.github.io/
@@ -22898,7 +22898,6 @@ yemancomic.com##+js(aopr,randoms)
 1111.baidu.com,bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.special_conf_skin .wrap1:style(background:none !important;)
 1111.baidu.com,bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###plat_recom_carousel[style$="380px;"]:style(height:80px !important;)
 233tw.com##+js(acis,onload)
-ahri8.top##+js(acis,document.querySelectorAll,popMagic)
 baomidou.com##+js(set, _AdBlockInit, true)
 bingfeng.tw##+js(nostif,newtag)
 chinaz.com###imgbd:style(background:none !important;)
@@ -22909,7 +22908,7 @@ cocomanhua.com##+js(aopr,__cad.cpm_popunder)
 cocomanhua.com##+js(aopr,__ad)
 ddrk.me,ddys.tv,ddys.art##+js(aopr,Object.prototype.ads.isInAdMode)
 dlkoo.com##+js(acis,setTimeout,testad)
-fpbsnc.com,lsntzzy3.com##+js(set,ps,noopFunc)
+lsntzzy3.com##+js(set,ps,noopFunc)
 ||huya.com/leaf/*=vodadv&$redirect=noop-0.1s.mp3,domain=huya.com
 ip.cn##img[src*="/img/"]:style(height:101px !important;)
 juxia.com##.mian_body:style(background-image:none !important;)
