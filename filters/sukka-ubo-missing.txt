@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Sat, 05 Dec 2026 01:04:56 GMT
+! Last modified: Sat, 05 Dec 2026 03:39:57 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,12 +8,12 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.7
+!   - Version: 2.1.17.8
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
-!   - Version: 202612050824
+!   - Version: 202612051107
 !   - Homepage: https://github.com/cjx82630/cjxlist
-!   - Last modified: 2026/12/05 08:24 +0800
+!   - Last modified: 2026/12/05 11:07 +0800
 ! * CJX's uBlock list
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/refs/heads/master/cjx-ublock.txt
 !   - Homepage: https://github.com/cjx82630/cjxlist
@@ -449242,7 +449242,7 @@ usatoday.com##+js(set, gnt.x.adm, )
 ||uiadmin.net/uview-plus/assets/js/3.1b3a95a0.
 ||eastmoney.com/trade/fundfavortonglan.
 ||bon.qq.com/bon
-news.qq.com###content-right > div > div[style]:last-child
+news.qq.com##.swiper[aria-label="趣玩卡片切换"]
 55188.com###recommended-by-admin
 eastmoney.com##p > a[href*="acttg.eastmoney.com"]
 5eplay.com##footer
