@@ -1,5 +1,5 @@
 ! Title: [sukka] Sukka Collections Combined
-! Last modified: Mon, 07 Dec 2026 03:33:02 GMT
+! Last modified: Mon, 07 Dec 2026 11:39:31 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -18,10 +18,10 @@
 !   - URL: https://cdn.jsdelivr.net/gh/easylist/easylist@master/custom-lists/youtube-whatdoyoulikedoforfun.txt
 ! * Adblock Warning Removal List
 !   - URL: https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
-!   - Version: 202612070322
+!   - Version: 202612071132
 !   - Homepage: https://github.com/easylist/antiadblockfilters
 !   - Licence: https://easylist.to/pages/licence.html
-!   - Last modified: 07 Dec 2026 03:22 UTC
+!   - Last modified: 07 Dec 2026 11:32 UTC
 ! * BarbBlock
 !   - URL: https://paulgb.github.io/BarbBlock/blacklists/ublock-origin.txt
 !   - Homepage: https://paulgb.github.io/
@@ -31,7 +31,7 @@
 !   - Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
 ! * 💊 Dandelion Sprout's Anti-Malware List
 !   - URL: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt
-!   - Version: 27November2026v1
+!   - Version: 07December2026v1
 !   - Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
 ! * 🛃 Anti-'Adoptables and Artsite NFTs' List
 !   - URL: https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/AntiAdoptablesList.txt
@@ -58,7 +58,7 @@
 !   - Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
 ! * 🚏 Anti-"Pinterest in search results" List
 !   - URL: https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/AntiPinterestInSearchResultsList.txt
-!   - Version: 21August2025v6-Beta
+!   - Version: 06December2026v1-Beta
 !   - Homepage: https://github.com/DandelionSprout/adfilt
 ! * 🚪 Browse websites without logging in
 !   - URL: https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/BrowseWebsitesWithoutLoggingIn.txt
@@ -3781,14 +3781,33 @@ download.cnet.com##.c-globalCard:has(a[href*="/AdsCleaner/"])
 ||199.59.243.222^$doc
 ||213.227.149.208^$all
 ||213.227.149.211^$all
-||redddit.com^$all
-||redit.com^$all
-||reditt.com^$all
-||reddtt.com^$all
-||reddtit.com^$all
+||redddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||redit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reditt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddtt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddtit.com^$all,domain=~you-were-likely-looking-for-reddit.com
 ||mirappe.com^$all
-||rreddit.com^$all
-||reddt.com^$all
+||rreddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||erddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rdedit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rdett.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddi.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddiit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddit.net^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddit.org^$all,domain=~you-were-likely-looking-for-reddit.com
+||redditt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||redtid.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reeddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||choto.click^$all
+||lotto60.com^$all
+||shopli.city^$all
+||technologycomputingdir.com^$all
+||zairuc.com^$all
+||103.224.182.220^$all
+||167.99.154.23^$all
+||207.154.244.157^$all
 ||ortrun-adi.com^$all
 ||paramonos-oha.com^$all
 ||roamingclicks.com^$all
@@ -13536,7 +13555,6 @@ http://secured21.*.com/|$all
 ||shieldedprivacyapp.com^$all
 ||shieldedwebaccess.com^$all
 ||shieldonlineaccess.com^$all
-||shopli.city^$all
 ||showmelocal.com^$all
 ||softprivacydefender.com^$all
 ||softprivacyshield.com^$all
@@ -17329,8 +17347,8 @@ rakuten.tv###card-zero-hour-climate-change-in-china--0
 rakuten.tv###card-desert-jewel-dunhuang--0
 rakuten.tv###card-land-of-diversity--0
 ! 🚏 Anti-"Pinterest in search results" List https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/AntiPinterestInSearchResultsList.txt
-www.google.*,ipv6.google.com#?#:is(.g,div[data-attrid^="images "],.isv-r):has(a[target=_blank]:is([href*=".pinterest.com/"],[href*="//www.pinterest."]))
-qwant.com##div[style^="width:"]:has(> a div:has-text(/^.*[/.]pinterest\.[a-z]{2,4}$/))
+www.google.*,ipv6.google.com##:is(.g,div[data-attrid^="images "],.isv-r):has(a[target=_blank]:is([href*=".pinterest.com/"],[href*="//www.pinterest."]))
+qwant.com##div[class*=" "][style]:has(a > div > div > div > div:has-text(/^(.*\.)?pinterest\.[a-z].*$/i))
 bing.com##ul[id^=mmComponent_images] > li:has(a[m*=".pinterest.com/"],a[m*="//www.pinterest."])
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##li[style^="padding-left:"]:has(> figure a:is([href*="//www.pinterest."],[href*=".pinterest.com/"]))
 search.brave.com,search.brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion##.image-result:has(span.image-metadata-source:has-text(/^.*(www\.)?[./]?pinterest\.[a-z]{1,4}$/))
