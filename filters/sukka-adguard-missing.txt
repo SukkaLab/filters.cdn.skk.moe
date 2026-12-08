@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Tue, 08 Dec 2026 03:31:41 GMT
+! Last modified: Tue, 08 Dec 2026 06:08:04 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Mon, 07 Dec 2026 14:03:27 +0000
+!   - Last modified: Mon, 07 Dec 2026 21:00:08 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Mon, 07 Dec 2026 01:09:27 +0000
@@ -6315,7 +6315,7 @@ upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, click, shouldOpenPopUp)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(set, blurred, false)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, /blur|focus/)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(trusted-set, document.visibilityState, json:"visible")
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(no-fetch-if, /scorecardresearch\.com|outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com/, , {"type": "opaque"})
+upfilesgo.com,upfiles.app,upfiles-urls.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
 upfilesgo.com##+js(set, vhit.detectAdblock, noopFunc)
 ||centratag.com^
 rentry.co##article:has(#download-your-archive-file)
@@ -7234,7 +7234,7 @@ pahe.ink##^script:min-text-length(50000)
 /^https?:\/\/[^\/]+\/[g-z][0-9a-z]{11}\/[0-9a-f]{10}(?:\.js)?$/$popup,frame,domain=pahe.plus|pahe.ink
 /^https?:\/\/refpa\d+\.com\//$all
 pahe.ink##+js(rmnt, script, /charCodeAt\(i\)\s*-\s*1\s*-\s*i\s*%\s*3/)
-pahe.ink##+js(aeld, , eat(ev))
+pahe.ink##+js(aeld, , (ev))
 pahe.ink##+js(aeld, click, run(e))
 pahe.ink##+js(aopw, onclick)
 pahe.ink##+js(aopw, onmousedown)
@@ -7244,31 +7244,36 @@ pahe.ink##+js(trusted-prevent-dom-bypass, Element.prototype.appendChild)
 pahe.ink##+js(set, Event.prototype.ctrlKey, true)
 pahe.ink##+js(set, Element.prototype.closest, falseFunc)
 pahe.ink##+js(set, Event.prototype.isTrusted, false)
+pahe.ink##+js(rmnt, script, /pushState[\s\S]+popstate/)
+pahe.ink##+js(aeld, popstate)
+pahe.ink##+js(set, history.pushState, noopFunc)
 *$xhr,redirect-rule=nooptext,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$xhr,image,script,frame,stylesheet,1p,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-/^https:\/\/[^\/]+\/[0-9a-z]{12}\/[^?#]+/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
+/^https:\/\/[^\/]+\/[0-9a-z]{6}[-_]?[0-9a-z]{6}\/[^?#]+/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
 pahe.plus##+js(set, blurred, false)
 pahe.plus##+js(aopr, app_vars.force_disable_adblock)
 pahe.plus##+js(aeld, /^(click|mousedown|mouseup|pointerdown|pointerup|touchstart|touchend)$/, /is.*Trusted/)
-pahe.plus##+js(trusted-prevent-dom-bypass, Element.prototype.appendChild)
-pahe.plus##+js(trusted-override-element-method, HTMLAnchorElement.prototype.dispatchEvent, 'a[target="_blank"]')
-pahe.plus##+js(aeld, /^(?:pointerdown|touchstart|pointerup|touchend|mousedown|mouseup|click)$/, eat(ev))
-pahe.plus##+js(aopw, onclick)
-pahe.plus##+js(aopw, onmousedown)
+pahe.plus##+js(aeld, /^(?:pointerdown|touchstart|pointerup|touchend|mousedown|mouseup|click)$/, (ev))
 pahe.plus##[href*=".js"]
+pahe.plus,intercelestial.com##+js(trusted-prevent-dom-bypass, Element.prototype.appendChild)
+pahe.plus,intercelestial.com##+js(trusted-override-element-method, HTMLAnchorElement.prototype.dispatchEvent, 'a[target="_blank"]')
+pahe.plus,intercelestial.com##+js(aopw, onclick)
+pahe.plus,intercelestial.com##+js(aopw, onmousedown)
 intercelestial.com##a[target="_blank"][style*="position"][rel]
-intercelestial.com##+js(aeld, , eat(ev))
+intercelestial.com##+js(aeld, , (ev))
 intercelestial.com##+js(aeld, click, run(e))
-intercelestial.com##+js(aopw, onclick)
-intercelestial.com##+js(aopw, onmousedown)
 intercelestial.com##+js(trusted-override-element-method, HTMLAnchorElement.prototype.dispatchEvent, 'a[target], a[target][style*="display: none;"]')
 intercelestial.com##+js(trusted-suppress-native-method, EventTarget.prototype.dispatchEvent, click|mousedown|pointerdown|touchstart, prevent)
-intercelestial.com##+js(trusted-prevent-dom-bypass, Element.prototype.appendChild)
 intercelestial.com##+js(set, Event.prototype.ctrlKey, true)
-intercelestial.com##+js(set, Element.prototype.closest, falseFunc)
 intercelestial.com##+js(set, Event.prototype.isTrusted, false)
+pahe.plus,intercelestial.com##+js(trusted-override-element-method, EventTarget.prototype.dispatchEvent, a[target])
+pahe.plus,intercelestial.com##+js(trusted-override-element-method, HTMLElement.prototype.click, a[target])
+pahe.plus,intercelestial.com##+js(nowoif)
+pahe.plus,intercelestial.com##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, EventTarget)
+pahe.plus,intercelestial.com##+js(aeld, /^(?:pointerdown|pointerup|touchstart|touchend|mousedown|mouseup|click)$/, , elements, window)
+pahe.plus,intercelestial.com##+js(rmnt, script, /\[3\x2c1\x2c4\x2c2\]\[j&3\]/)
 linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(nowoif)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
@@ -7281,6 +7286,7 @@ intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||adfractal.com^
 ||admediacore.com^
 ||antiadblockcore.org^
+||ardance.org^
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##^script:has-text(/;break;case \$\.|adb_detected|AdBlockCheck/)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(remove-node-text, script, /adb_detected|AdBlockCheck|;break;case \$\./i)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nowoif)
