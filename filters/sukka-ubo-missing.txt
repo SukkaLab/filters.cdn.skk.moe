@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 10 Dec 2026 07:41:34 GMT
+! Last modified: Thu, 10 Dec 2026 10:26:53 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.46
+!   - Version: 2.1.17.49
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -469234,6 +469234,10 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||api.vacationrenter.com/tracking/
+||vacationrenter.com/cdl1/
+||kissandfly.com/benu/
+nishinippon.co.jp##main > div > div.contents ~ div.grid:has(> #taboola-below-home-thumbnails-mobile)
 ||deutsche-rechner.de/*/trackevents
 ||eat.de/js/p.js
 ||dobreliski.pl/metrics/
@@ -475856,6 +475860,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+nbcsports.com##+js(set-constant, mParticle.Identity.getCurrentUser, noopFunc)
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
 @@||rtoaster.jp^$script,domain=nishikawa1566.com
 @@||miguvideo.com/mgs/websitev3/prd/*/js/fingerprint.js$domain=miguvideo.com
