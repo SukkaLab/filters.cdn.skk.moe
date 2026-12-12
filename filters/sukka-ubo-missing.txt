@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Sat, 12 Dec 2026 03:22:38 GMT
+! Last modified: Sat, 12 Dec 2026 07:03:42 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -470363,7 +470363,6 @@ lastminute.com.au/api/uisprime/track
 ||deliveroo.*/anonymous_user_guid.gif
 ||eazymut.pl/module/cdc_googletagmanager/
 ||eazymut.pl/module/fabfacebookpixel/
-||pay.yandex.ru/web/cl/click
 ||xplay.gg/api/server/analytics/mixpanel
 kf.qq.com##+js(set-constant, Aegis, noopFunc)
 ||app-de-na1.niceincontact.com/logger-public
