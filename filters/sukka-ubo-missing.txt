@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 14 Dec 2026 08:01:46 GMT
+! Last modified: Mon, 14 Dec 2026 10:01:15 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.81
+!   - Version: 2.1.17.83
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92195,6 +92195,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||stats.wolftv.st^
+||stats.ghostflix.st^
 ||cafe24hosting.weblog.cafe24.com^
 ||prod.events.mwm-publishing-platform.mwmwebapis.com^
 ||vitals-prod-*.run.app^
@@ -469246,6 +469248,8 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||nullpoantenna.com^$ping
+||s.boink.website/js/pa-
 ||instabridge.com/i3ex/
 ||nerdsheaven.de/api/hinweis|
 ||electroverse.com/view/speed-insights/script.js
