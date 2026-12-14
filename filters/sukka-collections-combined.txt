@@ -1,5 +1,5 @@
 ! Title: [sukka] Sukka Collections Combined
-! Last modified: Sun, 13 Dec 2026 21:43:18 GMT
+! Last modified: Mon, 14 Dec 2026 01:55:47 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -18,10 +18,10 @@
 !   - URL: https://cdn.jsdelivr.net/gh/easylist/easylist@master/custom-lists/youtube-whatdoyoulikedoforfun.txt
 ! * Adblock Warning Removal List
 !   - URL: https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
-!   - Version: 202612132131
+!   - Version: 202612140151
 !   - Homepage: https://github.com/easylist/antiadblockfilters
 !   - Licence: https://easylist.to/pages/licence.html
-!   - Last modified: 13 Dec 2026 21:31 UTC
+!   - Last modified: 14 Dec 2026 01:51 UTC
 ! * BarbBlock
 !   - URL: https://paulgb.github.io/BarbBlock/blacklists/ublock-origin.txt
 !   - Homepage: https://paulgb.github.io/
@@ -74,7 +74,7 @@
 !   - Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
 ! * ➗ Actually Legitimate URL Shortener Tool
 !   - URL: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt
-!   - Version: 07December2026v1
+!   - Version: 13December2026v2
 !   - Homepage: https://github.com/DandelionSprout/adfilt/discussions/163
 ! * 🐊 Imgur: Pure Imagery Experience
 !   - URL: https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/ImgurPureImageryExperience.txt
@@ -18915,7 +18915,6 @@ $removeparam=_rdc
 ||instagram.com^$doc,removeparam=target_user_id
 $removeparam=cp_ksver
 $removeparam=biw
-$removeparam=bih
 ||google.$removeparam=ved
 @@||google.*/url?$removeparam=ved
 $removeparam=usg,domain=~translate.googleusercontent.com|~google.*
@@ -18959,7 +18958,6 @@ $removeparam=uact,domain=www.google.*|ipv6.google.com
 ||support.google.com^$removeparam=ref_topic
 $removeparam=_x_tr_pto
 ||google.$doc,removeparam=/^sa=X$/
-||google.$doc,removeparam=/^sa=N$/
 ||support.google.com^$doc,removeparam=sjid
 $doc,removeparam=gs_lp,domain=www.google.*|ipv6.google.com
 ||www.google.*/search$removeparam=oq,doc
@@ -18986,8 +18984,6 @@ $doc,removeparam=sca_upv,domain=www.google.*|ipv6.google.com
 ||ipv6.google.com^$doc,removeparam=zx
 ||myaccount.google.com^$removeparam=source
 ||translate.google.com^$removeparam=/^tab=TT$/
-||www.google.$doc,removeparam=sstk
-||ipv6.google.com^$doc,removeparam=sstk
 ://www.google.$removeparam=/^num=\d{2,}$/
 ://ipv6.google.com^$removeparam=/^num=\d{2,}$/
 ://www.google.$removeparam=aep
