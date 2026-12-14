@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 14 Dec 2026 05:04:10 GMT
+! Last modified: Mon, 14 Dec 2026 08:01:46 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.78
+!   - Version: 2.1.17.81
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92195,6 +92195,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||cafe24hosting.weblog.cafe24.com^
 ||prod.events.mwm-publishing-platform.mwmwebapis.com^
 ||vitals-prod-*.run.app^
 ||umami.reelix.ac^
@@ -468720,6 +468721,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 /^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$/$match-case,script,~3p
 /^https:\/\/cs\d{3}\.\w+\.com\/cscript\/\d{3}\/[\w\d]+\.js$/$script,3p,match-case
 /.well-known/private-click-measurement
+/.bunny-shield/bd/bunnyprint.js^
 /wp-json/mc-jtt/v1/o|
 /.well-known/shopify/fec/produce
 /e/*^ip=*^beacon=
@@ -469244,6 +469246,8 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||instabridge.com/i3ex/
+||nerdsheaven.de/api/hinweis|
 ||electroverse.com/view/speed-insights/script.js
 ||electroverse.com/*/script.js
 ||electroverse.com/api/z|
@@ -469285,7 +469289,6 @@ friday.kodansha.co.jp###main-contents > section[class$="_recommended"]
 ||tally.so/api/forms/*/events|
 ||static.newsbreak.com/business/tracking/nbpixel.js
 ||milffuck.fun/_s/v.js
-||pimpbunny.com/.bunny-shield/bd/bunnyprint.js
 ||streamvsmov.com/api/embed-hit|
 ||daophim.*/metrics/
 ||cdn.tmtarget.com/tracking/
