@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 14 Dec 2026 17:31:34 GMT
+! Last modified: Tue, 15 Dec 2026 01:53:27 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.88
+!   - Version: 2.1.17.90
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -42023,6 +42023,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.sst.buoniwelfare.com^
 ||load.sst.burgerbaren.com^
 ||load.sst.butlers.com^
+||load.sst.buxibo.com^
 ||load.sst.cane-line.be^
 ||load.sst.cane-line.nl^
 ||load.sst.casablanca.at^
@@ -66172,6 +66173,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.abc.vpsserver.com^
 ||load.abc.vyzobd.com^
 ||load.abc.woolytrack.org^
+||load.abc.xo368kuy.space^
 ||load.abc.xxlcanvases.com^
 ||load.abc.yushefashion.com^
 ||load.abc01.alfabetinhoeducacional.com.br^
@@ -66296,6 +66298,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.api.blog.igrovers.com^
 ||load.api.blog.jekkax.com^
 ||load.api.blog.manjirax.com^
+||load.api.blog.plooxy.com^
 ||load.api.blog.torganpy.com^
 ||load.api.blogaki.com^
 ||load.api.brunarezendenutri.com.br^
@@ -67812,6 +67815,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.internalt.nugenix.com^
 ||load.internalt.visiontipstoday.com^
 ||load.internalt.wellnessfornerves.com^
+||load.iracema.leadadv.com.br^
 ||load.is.yourmoment.co.il^
 ||load.isp.insigniascreenprinting.com^
 ||load.j.500nosugar.com^
@@ -67890,6 +67894,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.m.choosetoconquer.com^
 ||load.m.haibu.de^
 ||load.m.haibu.nl^
+||load.m.mediazilla.com^
 ||load.m.mybabyacademy.co.uk^
 ||load.m.powerupyourpricing.com^
 ||load.m.projectdoctor.co.uk^
@@ -69024,6 +69029,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.ss.haguewaterofmd.com^
 ||load.ss.hangtherapy.com^
 ||load.ss.happyhiller.com^
+||load.ss.harekrishnamart.com^
 ||load.ss.heatreach.co^
 ||load.ss.hiredigital.com^
 ||load.ss.hittnergroup.com^
@@ -69645,6 +69651,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.sst.zenu.com.au^
 ||load.sst22.ebrahimhendawy.com^
 ||load.sstag.gomlaza.com^
+||load.sstag.seowilko.com^
 ||load.sstag.wilko.marketing^
 ||load.sstagging.sunvalleyepoxy.net^
 ||load.sstags.superjeweler.com^
@@ -69791,6 +69798,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.stape.tatoscredito.com.br^
 ||load.stape.terapeutaderesultados.com.br^
 ||load.stape.thaismassa.com.br^
+||load.stape.tradercyber.com^
 ||load.stape.uselumnis.com^
 ||load.stape.viviansampaio.com.br^
 ||load.stape.wisehealth.com.br^
