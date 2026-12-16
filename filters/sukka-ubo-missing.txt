@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 16 Dec 2026 06:58:22 GMT
+! Last modified: Wed, 16 Dec 2026 08:41:25 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.3
+!   - Version: 2.1.18.4
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92653,6 +92653,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||sbs-log.cloud.sbs.co.kr^
 ||pwc.pravda.com.ua^
@@ -487698,7 +487699,6 @@ ciudad.com.ar###cxense-wrapper
 ||samsungtechwin.com/*.gif?orig=
 ||samsungtechwin.com/*.gif?e=
 ||marche.onward.co.jp/*/sys/top_adobe_analytics.js
-||nelo2-col.navercorp.com^$domain=~map.naver.com
 ||rs.mail.ru^$domain=~account.mail.ru
 ||click.aliexpress.com^$image,script
 ||dw.cbsi.com^$domain=~cbsi.com
