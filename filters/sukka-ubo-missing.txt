@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 16 Dec 2026 09:52:10 GMT
+! Last modified: Wed, 16 Dec 2026 13:30:46 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.5
+!   - Version: 2.1.18.6
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -491027,6 +491027,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 nbcsports.com##+js(set-constant, mParticle.Identity.getCurrentUser, noopFunc)
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
