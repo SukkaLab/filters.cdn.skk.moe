@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 17 Dec 2026 02:29:44 GMT
+! Last modified: Thu, 17 Dec 2026 08:30:51 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.12
+!   - Version: 2.1.18.14
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -483833,6 +483833,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 /^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$/$match-case,script,~3p
 /^https:\/\/cs\d{3}\.\w+\.com\/cscript\/\d{3}\/[\w\d]+\.js$/$script,3p,match-case
 /.well-known/private-click-measurement
+/wp-content/pa-t.js^
 /.bunny-shield/bd/bunnyprint.js^
 /wp-json/mc-jtt/v1/o|
 /.well-known/shopify/fec/produce
@@ -484358,6 +484359,8 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
+||getmatch.ru/api/analytics/
 ||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
