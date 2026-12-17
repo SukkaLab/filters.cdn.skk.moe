@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 17 Dec 2026 08:30:51 GMT
+! Last modified: Thu, 17 Dec 2026 13:11:40 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.14
+!   - Version: 2.1.18.16
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -220,6 +220,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
@@ -32561,7 +32562,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||epiphany.masterworks.digital^
 ||expo.piwiksandbox.com^
 ||fse.piwikpro.pl^
-||gmn.gloo.com^
 ||halo.piwiksandbox.com^
 ||intranetstats.tennet.eu^
 ||logfiles.storck.com^
@@ -33571,7 +33571,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tracks.davidkingsbury.co.uk^
 ||trc.hyperxgadgets.com^
 ||trck.acetrck.com^
-||trck.bestonlinecasino.club^
 ||trck.fareshare.org^
 ||trck.theuniversalsavings.com^
 ||trckn.dailytradingdigest.com^
@@ -92653,6 +92652,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
 ||nelo2-col.navercorp.com^
@@ -484359,6 +484359,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||getmatch.ru/api/analytics/
 ||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
@@ -491037,6 +491038,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~3p
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 nbcsports.com##+js(set-constant, mParticle.Identity.getCurrentUser, noopFunc)
