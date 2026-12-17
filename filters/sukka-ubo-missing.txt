@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 17 Dec 2026 16:37:32 GMT
+! Last modified: Thu, 17 Dec 2026 19:00:03 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.17
+!   - Version: 2.1.18.18
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92656,6 +92656,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
+||dp-collect.elementagames.com^
 ||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||sbs-log.cloud.sbs.co.kr^
@@ -484367,6 +484368,8 @@ getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
+||tiger-algebra.com/papi/vitals
+||elementagames.com/server/index.php/home/point$xhr
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
 ||neuralanalog.com/fb-capi/
@@ -490008,7 +490011,6 @@ dlsdk.appsflyer.com^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
 ||log.elementagames.com^
-||dp-collect.elementagames.com^
 ||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
