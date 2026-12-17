@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Wed, 16 Dec 2026 22:12:22 GMT
+! Last modified: Thu, 17 Dec 2026 02:29:44 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Wed, 16 Dec 2026 16:00:44 +0000
+!   - Last modified: Wed, 16 Dec 2026 21:49:06 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Sun, 13 Dec 2026 21:32:14 +0000
@@ -20,7 +20,7 @@
 !   - Last modified: Tue, 15 Dec 2026 07:12:39 +0000
 ! * uBlock filters – Quick fixes
 !   - URL: https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
-!   - Last modified: Wed, 16 Dec 2026 17:05:04 +0000
+!   - Last modified: Wed, 16 Dec 2026 19:33:53 +0000
 ! * uBlock filters – Experimental
 !   - URL: https://ublockorigin.pages.dev/filters/experimental.min.txt
 !   - Last modified: Sun, 06 Dec 2026 08:48:28 +0000
@@ -30,7 +30,7 @@
 !   - Last modified: Mon, 14 Dec 2026 18:45:17 +0000
 ! * uBlock filters – Annoyances
 !   - URL: https://ublockorigin.pages.dev/filters/annoyances.min.txt
-!   - Last modified: Mon, 14 Dec 2026 14:29:12 +0000
+!   - Last modified: Wed, 16 Dec 2026 21:51:00 +0000
 ! --------------------------------------------------------------
 ! uBlock filters https://ublockorigin.pages.dev/filters/filters.min.txt
 *_ad_$media,domain=youtube.com,3p
@@ -33522,8 +33522,10 @@ linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
 intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|ABCDEFGHI|charAt|fromCharCode|\>\>/)
+intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader|atob|while|charCodeAt|stylesheet|firstChild|ABCDEF|charAt|fromCharCode|\>\>|Math\.floor|break/)
 intercelestial.com,pahe.plus##+js(rmnt, script, /[a-zA-Z0-9]{500}/)
+intercelestial.com,pahe.plus##^meta[name]
+intercelestial.com,pahe.plus##^style:has-text(/[a-zA-Z0-9\.]{500,}/)
 *$csp=script-src 'self' 'unsafe-inline' *,domain=intercelestial.com|pahe.plus
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.attachShadow, /^/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
@@ -39524,3 +39526,4 @@ webtoons.com##.ly_wrap
 webtoons.com##body:style(overflow:auto !important)
 hd.kinopoisk.ru,www.kinopoisk.ru##+js(trusted-set-cookie, disable_server_sso_redirect, 1, 1year)
 fastpic.org,~new.fastpic.org##+js(trusted-set-cookie, refresh, yes, 3600, , reload, 1)
+headphones.com##html > div:empty:style(display: block !important;)
