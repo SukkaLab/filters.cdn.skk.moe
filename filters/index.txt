@@ -1,5 +1,5 @@
 ! Title: [sukka] Sukka Filters
-! Last modified: Fri, 18 Dec 2026 21:43:35 GMT
+! Last modified: Fri, 18 Dec 2026 21:46:00 GMT
 ! Expires: 1 hours
 ! Description: The filters from Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -218,6 +218,7 @@ fulicat.com##+js(set, LA.init, noopFunc)
 /AWSC/nc/*/nc.js
 ||dazn.com/gtg/metrics
 ||make.fun/api/telemetry
+||dsv.accor.com^
 ||gstatic.olympics.com/s3/ddna/ddna-analytics.js$redirect=noop.js
 ||railway.com/googletag/
 ||railway.com/graphql/internal?q=eventBatchTrack
