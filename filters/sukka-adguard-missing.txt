@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Wed, 23 Dec 2026 08:51:25 GMT
+! Last modified: Wed, 23 Dec 2026 13:53:34 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,22 +8,22 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Wed, 23 Dec 2026 03:15:08 +0000
+!   - Last modified: Wed, 23 Dec 2026 09:26:00 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Mon, 21 Dec 2026 12:32:20 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
-!   - Last modified: Tue, 22 Dec 2026 15:50:28 +0000
+!   - Last modified: Wed, 23 Dec 2026 06:38:10 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
-!   - Last modified: Tue, 15 Dec 2026 07:12:39 +0000
+!   - Last modified: Wed, 23 Dec 2026 07:45:02 +0000
 ! * uBlock filters – Quick fixes
 !   - URL: https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
 !   - Last modified: Wed, 23 Dec 2026 03:13:29 +0000
 ! * uBlock filters – Experimental
 !   - URL: https://ublockorigin.pages.dev/filters/experimental.min.txt
-!   - Last modified: Sun, 06 Dec 2026 08:48:28 +0000
+!   - Last modified: Wed, 23 Dec 2026 05:34:52 +0000
 ! * uBlock filters – Cookie Notices
 !   - URL: https://ublockorigin.pages.dev/filters/annoyances-cookies.txt
 !   - Homepage: https://github.com/uBlockOrigin/uAssets
@@ -7499,7 +7499,6 @@ braflix.uk##+js(rmnt, script, random)
 ||bellnewyork.org^
 ||blanketallow.com^
 ||breedsmuteexams.com^
-||capitalhospitals.org^
 ||chalkedwhiningromance.com^
 ||combatbaskstationery.com^
 ||confidecross.com^
@@ -24055,6 +24054,11 @@ meinvz.eu##+js(nostif, .offsetHeight)
 meinvz.eu##+js(rmnt, script, adblock-detector)
 lustfocus.net###clickfakeplayer[href]:remove-attr(href)
 fflivegame.com##+js(aeld, click, showAdWithLogic)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.allow_adblock, true)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(set, Object.prototype.settings, emptyObj)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune-fetch-response, data.settings)
+vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com##+js(json-prune, stream.ads)
+||latgw.fun^
 ! uBlock filters – Badware risks https://ublockorigin.pages.dev/filters/badware.min.txt
 ||flexytalk.net^
 ||vlc.de^$doc
@@ -30529,6 +30533,7 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x|void function/)
 ||analytics.vixcloud.cc^
 ||r.freecode.sh^
 ||auth.freecode.sh/api/auth/freecode/analytics/
+/api/view$method=post,xhr,ping,domain=vidhigh-play.com|vidhigh-player.com|vidhigh-embed.com
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
 ||safelinkconverter.com^$script,3p
 /adsensebase.js$script
@@ -33178,6 +33183,7 @@ funradio.fr##+js(trusted-set, getUserConsentStatus, json:{"dailymotion":true}, a
 firstinspires.org##+js(set, googleAnalytics, noopFunc)
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=ekstrabladet.dk
 ||dmt.fidelity.com/prod/meas/$badfilter
+@@||tili.sanoma.fi^$cname
 ! uBlock filters – Quick fixes https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
 @@||hb.vntsm.com/v4/live/vms/sites/aternos.org/index.js$script,domain=aternos.org
 @@||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,domain=aternos.org
@@ -33696,7 +33702,7 @@ www.youtube.com##+js(trusted-edit-inbound-object, JSON.stringify, 0, [?.serializ
 www.youtube.com##+js(json-prune, contents.twoColumnBrowseResultsRenderer.tabs.[].tabRenderer.content.richGridRenderer.contents.[-].richItemRenderer.content.adSlotRenderer)
 www.youtube.com##+js(edit-object-on-setter, ytInitialData, $..richItemRenderer[?@..adSlotRenderer])
 www.youtube.com##+js(json-prune-xhr-response, contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents.[-].adSlotRenderer contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents.[].shelfRenderer.content.horizontalListRenderer.items.[-].adSlotRenderer, , propsToMatch, url:/browse)
-www.youtube.com##.ytSnackbarContainerOpened:has(> snackbar-view-model > .snackbarViewModelEngagementBarWrapper .ytAttributedStringWhiteSpacePreWrap[style])
+www.youtube.com##ytd-app[is-watch-page] .snackbarViewModelEngagementBarWrapper:has-text(/interruptions/)
 ||ttvnw.net/v1/playlist$xhr,3p,replace=/#EXT-X-DATERANGE:ID="(stitched-ad|maf-ad|source|trigger)"\S+\n|#EXT-X-DATERANGE:ID=\S+?CLASS="twitch-(?:stream-source|trigger|maf-ad)"\S+\n|#EXT-X-DATERANGE:\S+?CLASS="twitch-ad-quartile".+?(?=(#EXT-X-DATERANGE|$))|(\n#EXT-X-DISCONTINUITY\s|#EXT-X-TWITCH-PREFETCH\S+)//gs
 www.twitch.tv##[data-a-target="video-ad-label"]
 www.twitch.tv##[data-a-target="video-ad-countdown"]
