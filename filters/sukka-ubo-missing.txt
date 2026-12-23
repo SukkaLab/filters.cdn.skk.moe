@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 23 Dec 2026 13:53:34 GMT
+! Last modified: Wed, 23 Dec 2026 17:18:51 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.60
+!   - Version: 2.1.18.63
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -1429,6 +1429,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||fbthirdpartypixel.com^$3p
 ||tracking.parte.com^$3p
 ||permutive.app^$3p
+||prmutv.co^$3p
 ||f.sen.seg.br^$3p
 ||stat-feedot.ru^$3p
 ||analytics.kkb.com.tr^$3p
@@ -92655,6 +92656,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
@@ -484370,6 +484372,8 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 /prod/dfm/t8y9347t.min.js$redirect=noop.txt,important,domain=dailycamera.com,image,media,subdocument,stylesheet,script,xhr,other
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
