@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 24 Dec 2026 02:42:26 GMT
+! Last modified: Thu, 24 Dec 2026 08:56:19 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.66
+!   - Version: 2.1.18.71
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92656,6 +92656,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||monitoring.senpai.house^
 ||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
@@ -99405,8 +99406,10 @@ prd.api.bleacherreport.com^
 ||stat.pravdafrance.com^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
+||log.shortbread.console.api.aws^
 ||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
+||tools.shortbread.panorama.console.api.aws^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
 ||telemetry.insights.video.a2z.com^
@@ -484375,6 +484378,12 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
+||assets.voyado.com/jsfiles/analytics_*.min.js
+||blog.hatena.ne.jp/api/log?
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
 ||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
@@ -491073,6 +491082,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~3p
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
