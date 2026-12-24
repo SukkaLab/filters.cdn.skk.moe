@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 24 Dec 2026 19:58:38 GMT
+! Last modified: Thu, 24 Dec 2026 23:03:53 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -99407,10 +99407,8 @@ prd.api.bleacherreport.com^
 ||stat.pravdafrance.com^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
-||log.shortbread.console.api.aws^
 ||log.shortbread.aws.dev^
 ||shortbread.analytics.console.aws.a2z.com^
-||tools.shortbread.panorama.console.api.aws^
 ||d2c.aws.amazon.com^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
