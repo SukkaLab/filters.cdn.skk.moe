@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 24 Dec 2026 08:56:19 GMT
+! Last modified: Thu, 24 Dec 2026 13:57:29 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.71
+!   - Version: 2.1.18.74
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92656,6 +92656,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||pa.cdn.uis.awsstatic.com^
 ||monitoring.senpai.house^
 ||px.washingtonpost.com^
 ||rt.hwupgrade.it^
@@ -99407,9 +99408,10 @@ prd.api.bleacherreport.com^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
 ||log.shortbread.console.api.aws^
-||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
+||shortbread.analytics.console.aws.a2z.com^
 ||tools.shortbread.panorama.console.api.aws^
+||d2c.aws.amazon.com^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
 ||telemetry.insights.video.a2z.com^
@@ -483947,7 +483949,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pxl-us.
 /impr-trck?
 /prgr-trk?
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 .co/gr?id=
 /api/site/tracking-config/*
 /api/track|$3p,xhr
@@ -484378,6 +484380,10 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||api.atomicmail.io/v*/users/analytics/
+||api.atomicmail.io/v*/nudges/visit
+||console.aws.amazon.com/panoramaroute|
+||panorama.console.api.aws/panoramaroute|
 ||console.api.aws/telemetry/
 ||console.aws.a2z.com/telemetry/
 ||classicrank.com/api/hi?
