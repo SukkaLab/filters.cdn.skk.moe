@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Fri, 25 Dec 2026 02:38:19 GMT
+! Last modified: Fri, 25 Dec 2026 09:04:55 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -11,10 +11,10 @@
 !   - Last modified: Thu, 24 Dec 2026 20:56:07 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
-!   - Last modified: Thu, 24 Dec 2026 20:28:04 +0000
+!   - Last modified: Fri, 25 Dec 2026 06:54:30 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
-!   - Last modified: Thu, 24 Dec 2026 07:18:58 +0000
+!   - Last modified: Fri, 25 Dec 2026 05:34:52 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
 !   - Last modified: Wed, 23 Dec 2026 07:45:02 +0000
@@ -28744,6 +28744,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||d33f51dyacx7bd.cloudfront.net^$all
 ||dcbbwymp1bhlf.cloudfront.net^$all
 ||noamaddons.st^$all
+||kastropolites.com^$all
 ! uBlock filters – Privacy https://ublockorigin.pages.dev/filters/privacy.min.txt
 ||google-analytics.com/analytics.js$script,xhr,redirect=google-analytics_analytics.js:5
 ||google-analytics.com/cx/api.js$script,redirect=google-analytics.com/cx/api.js:5
@@ -30458,11 +30459,12 @@ vaughn.live##+js(no-fetch-if, method:POST body:zaraz)
 ||vaughn.live/vsz/
 x.com##+js(no-xhr-if, viewer.json)
 x.com##+js(no-fetch-if, viewer.json)
-x.com##+js(no-xhr-if, method:/POST/i /timeline\.json|update\.json/)
-x.com##+js(no-fetch-if, method:/POST/i /timeline\.json|update\.json/)
+x.com##+js(no-xhr-if, method:/POST/i timeline.json)
+x.com##+js(no-fetch-if, method:/POST/i timeline.json)
 x.com##+js(proxy-apply-config, {"skipToString":true})
 x.com##+js(no-xhr-if, viewer_context.json)
 x.com##+js(no-fetch-if, viewer_context.json)
+||api.x.com/1.1/session/update.json$xhr,method=post
 ||x.com/i/api/1.1/graphql/viewer_context.json$ping
 telegraph.co.uk##.onward-journey
 civitai.com##+js(no-fetch-if, faro.civitai.com)
