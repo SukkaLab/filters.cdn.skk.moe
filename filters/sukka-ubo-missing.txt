@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Fri, 25 Dec 2026 13:53:37 GMT
+! Last modified: Fri, 25 Dec 2026 17:14:43 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.82
+!   - Version: 2.1.18.83
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -27695,157 +27695,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||webtracking.clavesolutions.co.uk^
 ||daraz.com^$3p
 ||affex.org^
-||14.net.easyjet.com^
-||144.net.easyjet.com^
-||accessibilite.net.home24.fr^
-||act.net.home24.fr^
-||calendrier.net.home24.fr^
-||ci-com.edgekey.login.net.easyjet.com^
-||combrand.v1.edgekey.net.easyjet.com^
-||dk-psa.com-docs.edgekey.net.easyjet.com^
-||dk-psa.com.cdnkey.net.easyjet.com^
-||dk-psa.com.edgekey-ex.net.easyjet.com^
-||dk-psa.com.edgekey.alpha.net.easyjet.com^
-||dk-psa.com.edgekeycdn.net.easyjet.com^
-||dk-psa.com.mirroredgekey.net.easyjet.com^
-||dk-psa.com.newkey.net.easyjet.com^
-||dk-psa.com.notificationsedgekey.net.easyjet.com^
-||dk-psa.com.page.edgekey.net.easyjet.com^
-||dk-psa.com.production-edgekey.net.easyjet.com^
-||dk-psa.com.uat-edgekey.net.easyjet.com^
-||dk-psa.mavencom.edgekey.net.easyjet.com^
-||dk-psa.staticcom.edgekey.net.easyjet.com^
-||dub-hotac-bluekey.ex.net.easyjet.com^
-||easyjet.business-com.edgekey.net.easyjet.com^
-||easyjet.com-dub-hotac-blue.edgekey.net.easyjet.com^
-||easyjet.com.edgekey-ei-api-sit1.net.easyjet.com^
-||easyjet.com.edgekey-grafana.net.easyjet.com^
-||easyjet.com.edgekey-production.net.easyjet.com^
-||easyjet.com.edgekey.admin.net.easyjet.com^
-||easyjet.com.edgekey.org.net.easyjet.com^
-||easyjet.com.ei-elastic-test-amq-1a-116.net.easyjet.com^
-||easyjet.com.fra-paymentapi-v1.net.easyjet.com^
-||easyjet.com.lb.rg-psa.net.easyjet.com^
-||easyjet.com.rg-psa.uat.net.easyjet.com^
-||easyjet.com.tpe.mediacentre.net.easyjet.com^
-||easyjet.combrand.edgekey.net.easyjet.com^
-||easyjet.combrand.tpe.net.easyjet.com^
-||easyjet.comei-elastic-test-amq-1a-083.edgekey.net.easyjet.com^
-||easyjet.comids.edgekey.net.easyjet.com^
-||easyjet.docscom.rg-psa.net.easyjet.com^
-||easyjet.elasticcom.tpe.net.easyjet.com^
-||easyjet.inner.com.edgekey.net.easyjet.com^
-||easyjet.org.com.rg-psa.net.easyjet.com^
-||easyjet.pde-api-uat-com.edgekey.net.easyjet.com^
-||easyjet.pre-com.tpe.net.easyjet.com^
-||easyjet.prodcom.rg-psa.net.easyjet.com^
-||easyjet.spiritawards-test-com.edgekey.net.easyjet.com^
-||easyjet.staff.com.edgekey.net.easyjet.com^
-||easyjet.stage1.com.edgekey.net.easyjet.com^
-||easyjet.testingcom.edgekey.net.easyjet.com^
-||easyjetei-elastic-test-amq-1a-036.com.edgekey.net.easyjet.com^
-||easyjetelasticbeanstalk.com.edgekey.net.easyjet.com^
-||easyjetgit-uat.com.edgekey.net.easyjet.com^
-||easyjetxholidays.com.edgekey.net.easyjet.com^
-||ei-api.gwy.easyjet-customercharter.com.edgekey.net.easyjet.com^
-||ei-api.gwy.easyjet.com.businessrelationshipregistrationkey.net.easyjet.com^
-||ei-api.gwy.easyjet.com.edgekey-ei-elastic-test-amq-1a-048.net.easyjet.com^
-||ei-api.gwy.ei-elastic-test-amq-1a-006.easyjet.com.edgekey.net.easyjet.com^
-||ei-api.gwy.ei-elastic-test-amq-1a-129.com.edgekey.net.easyjet.com^
-||ei-api.systemtest-dub-avl-greengwy.easyjet.com.edgekey.net.easyjet.com^
-||ei-apicom-prod.edgekey.net.easyjet.com^
-||ei-apicom.alphakey.net.easyjet.com^
-||ei-apicom.edgekey.cvs.net.easyjet.com^
-||ei-apicom.edgekeyapp.net.easyjet.com^
-||ei-apicom.europe-edgekey.net.easyjet.com^
-||ei-apicom.scanedgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-006.edgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-072gwy.easyjet.com.edgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-194.net.easyjet.com^
-||ei-elastic-test-amq-1a-208.internal-api.net.easyjet.com^
-||ei-elastic-test-amq-1a-229.net.easyjet.com^
-||gwy.easyjet-ei-elastic-test-amq-1a-029.com.edgekey.net.easyjet.com^
-||gwy.easyjet.comei-elastic-test-amq-1a-251.edgekey.net.easyjet.com^
-||hr.ssh.csr21.net.easyjet.com^
-||ip84.net.home24.fr^
-||jira-test.edgekey-partner.net.easyjet.com^
-||jira-test.edgekeyplus.net.easyjet.com^
-||jira-test.edgekeyst.net.easyjet.com^
-||jira-test.gateway-edgekey.net.easyjet.com^
-||jira-test.production.edgekey.net.easyjet.com^
-||lsrp.net.home24.fr^
-||mft.net.home24.fr^
-||net.carrefour.es^
-||net.elogia.net^
-||net.home24.at^
-||net.home24.be^
-||net.home24.nl^
-||net.jumia.ci^
-||net.jumia.ma^
-||net.steiner-vision.es^
-||outlook.apicsr12.net.easyjet.com^
-||private-csr21.net.easyjet.com^
-||pubcsr12.confluence.net.easyjet.com^
-||redirectvirusgoogle.net.mydays.de^
-||reset.net.home24.fr^
-||service.belboon.com^
-||staging.payment.net.easyjet.com^
-||test.testing1.net.easyjet.com^
-||testsystem.net.easyjet.com^
-||tr.netsalesmedia.pl^
-||tracking.csr12.net.easyjet.com^
-||trpkktzakr.easyjet.com.cpanel.net.easyjet.com^
-||uat-dub-sc1-green.tc-nonprod.net.easyjet.com^
-||us.ssh.csr21.net.easyjet.com^
-||vipredirectaccept-domain.net.mydays.de^
-||ww1.net.home24.fr^
-||zebra.net.home24.fr^
-||afi.lendon.pl^
-||api.net.idealo-partner.com^
-||brillen.demarketing.net.brillen.pl^
-||car21-ci.net.abomix.de^
-||car21.admin.net.abomix.de^
-||car21.sentinel.net.abomix.de^
-||car21gray.net.abomix.de^
-||car40-lb.net.abomix.de^
-||cms.net.abomix.de^
-||csr12.net.penny.de^
-||download.mail.net.zooroyal.at^
-||frontpagecsr41.net.abomix.de^
-||fw-csr11.net.abomix.de^
-||gray-csr12.net.abomix.de^
-||h5-csr12.net.abomix.de^
-||ig.cubegroup.pl^
-||latin-csr31.net.abomix.de^
-||legacy-car21.net.abomix.de^
-||marketing.net.brillen.at^
-||marketing.net.dinlokaleoptiker.dk^
-||marketing.net.focus.versicherung^
-||marketing.net.specsfactory.co.uk^
-||marketing.net.steiner-vision.it^
-||marketing.net.zooroyal.at^
-||net.daraz.lk^
-||net.daraz.pk^
-||net.depauli.com^
-||net.gafas.es^
-||net.home24.de^
-||net.jockey.de^
-||net.jumia.co.ke^
-||net.jumia.sn^
-||net.jumia.ug^
-||net.mydays.at^
-||net.rewe.de^
-||net.steiner-vision.at^
-||net.wink.es^
-||net.zooroyal.cz^
-||partner.net.performance360.de^
-||staging-car40.net.abomix.de^
-||system.netsalesmedia.pl^
-||testing1-csr21.net.abomix.de^
-||ui.net.idealo-partner.com^
-||winter.net.penny.de^
-||wordpress.csr21.net.home24.fr^
-||wwwgewinnspiel.net.abomix.de^
 ||acsam-script.ivwonline.org^
 ||at_w_atexxpressdata-c3a3188a23.exxpress.at^
 ||data-00460c60fa.eurotransport.de^
