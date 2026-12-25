@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Fri, 25 Dec 2026 19:50:03 GMT
+! Last modified: Fri, 25 Dec 2026 23:02:47 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.85
+!   - Version: 2.1.18.86
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -83888,7 +83888,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||sst.mentoriadvalor.com^
 ||sst.merakisalud.com^
 ||sst.merakisouljourney.com^
-||sst.merchology.com^
 ||sst.merelinwonderland.nl^
 ||sst.metanoiaexpeditions.com^
 ||sst.metissupplements.com^
@@ -93032,7 +93031,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||app.rinokasino.cz^
 ||app.spinfin-casino.cz^
 ||app.switchcore.se^
-||aptimesi.cmsfly.com^
 ||assets.bitcoincasinosportugal.com^
 ||assets.casinoportugalguia.com^
 ||assets.designthinking.co.nz^
