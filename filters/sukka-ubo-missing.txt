@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Fri, 25 Dec 2026 17:14:43 GMT
+! Last modified: Fri, 25 Dec 2026 19:50:03 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.83
+!   - Version: 2.1.18.85
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -484226,9 +484226,11 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||sourceforge.net/software/visit?
 ||gtahub.st/_r/api/track|
 ||api.atomicmail.io/v*/users/analytics/
 ||api.atomicmail.io/v*/nudges/visit
+||ifcmarkets.com/m59p/
 ||console.aws.amazon.com/panoramaroute|
 ||panorama.console.api.aws/panoramaroute|
 ||console.api.aws/telemetry/
