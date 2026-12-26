@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Sat, 26 Dec 2026 02:22:43 GMT
+! Last modified: Sat, 26 Dec 2026 08:43:24 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,13 +8,13 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Fri, 25 Dec 2026 22:02:47 +0000
+!   - Last modified: Sat, 26 Dec 2026 05:57:09 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Fri, 25 Dec 2026 19:21:25 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
-!   - Last modified: Fri, 25 Dec 2026 17:19:31 +0000
+!   - Last modified: Sat, 26 Dec 2026 07:06:13 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
 !   - Last modified: Wed, 23 Dec 2026 07:45:02 +0000
@@ -30,7 +30,7 @@
 !   - Last modified: Tue, 22 Dec 2026 04:31:07 +0000
 ! * uBlock filters – Annoyances
 !   - URL: https://ublockorigin.pages.dev/filters/annoyances.min.txt
-!   - Last modified: Fri, 25 Dec 2026 08:51:55 +0000
+!   - Last modified: Sat, 26 Dec 2026 05:57:09 +0000
 ! --------------------------------------------------------------
 ! uBlock filters https://ublockorigin.pages.dev/filters/filters.min.txt
 *_ad_$media,domain=youtube.com,3p
@@ -11359,6 +11359,7 @@ tio.ch##+js(aeld, error)
 tio.ch##+js(ra, href, a[href*="/ads.php"][target="_blank"])
 @@||tio.ch^$ghide
 tio.ch##.ad
+tio.ch##+js(set, app.m.config.layoutGuard, false)
 javfull.net##+js(nosiif, _0x)
 javfull.net###wrapfabtest:style(height:1px !important;width:1px !important)
 xxgasm.com##+js(aopr, decodeURI)
@@ -13742,6 +13743,7 @@ calculator-online.net##+js(set, load_ads, trueFunc)
 calculator-online.net##.sticky_ad
 calculator-online.net##.related_box:has(.adds):style(height: 1px !important;)
 onionplay.*###clickfkplayer[href]:remove-attr(href)
+onionplay.*##+js(json-edit, ..playCode, matches, playCode)
 iguarras.com,iputitas.net##+js(aopr, afScript)
 messitv.net##+js(aopw, atOptions)
 ||clk.asia/sw.js$script,1p
@@ -24071,6 +24073,7 @@ vidhigh-play.com,vidhigh-player.com,vidhigh-embed.com,vidhigh-stream.com##+js(js
 ||multiplayer.it/static/js/adblock_check.$script,1p
 ||exopanda.com/js/antiadblock.js
 ||exopanda.com/js/ads.js
+icy-veins.com##+js(set-local-storage-item, fs.cdi, 0)
 ! uBlock filters – Badware risks https://ublockorigin.pages.dev/filters/badware.min.txt
 ||flexytalk.net^
 ||vlc.de^$doc
@@ -30472,8 +30475,8 @@ x.com##+js(no-fetch-if, method:/POST/i timeline.json)
 x.com##+js(proxy-apply-config, {"skipToString":true})
 x.com##+js(no-xhr-if, viewer_context.json)
 x.com##+js(no-fetch-if, viewer_context.json)
-x.com##+js(no-xhr-if, api.x.com/1.1/session/update.json method:POST)
-x.com##+js(no-fetch-if, api.x.com/1.1/session/update.json method:POST)
+x.com##+js(no-xhr-if, api.x.com/1.1/session/update.json method:/POST/i)
+x.com##+js(no-fetch-if, api.x.com/1.1/session/update.json method:/POST/i)
 ||x.com/i/api/1.1/graphql/viewer_context.json$ping
 telegraph.co.uk##.onward-journey
 civitai.com##+js(no-fetch-if, faro.civitai.com)
@@ -37213,6 +37216,7 @@ adult-tv-channels.click##+js(set-session-storage-item, adp-closed, 1)
 neoseeker.com##+js(nostif, whetherdo)
 neoseeker.com##+js(rmnt, script, raptiveAdblockDetected)
 abyssplayer.com,mobomark2021.com##.vjs-adblock-note, .vjs-adpart-note
+||tools.realgm.com/*.js|$script,1p
 ||holyclock.com^$3p
 ||shomershabes.com^$3p
 ||shomershabes.co.il^$3p
