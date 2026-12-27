@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Sun, 27 Dec 2026 18:52:11 GMT
+! Last modified: Sun, 27 Dec 2026 22:27:04 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Sun, 27 Dec 2026 14:08:06 +0000
+!   - Last modified: Sun, 27 Dec 2026 16:56:56 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Sat, 26 Dec 2026 16:45:52 +0000
@@ -5915,7 +5915,8 @@ premid.app##ins.adsbygoogle
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=premid.app
 @@||techdracula.com^$ghide
 techdracula.com##ins.adsbygoogle
-@@*$ghide,domain=gplinks.*|skrresults.com
+@@*$ghide,domain=gplinks.co|skrresults.com
+||tracki.click/ads/js/embed.js$script
 skrresults.com##center, .main-content, .myTimerDiv, .myTimer, .SmileyBanner, .myWaitingDiv:others()
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)
@@ -5923,7 +5924,6 @@ skrresults.com##+js(set, navigator.brave, undefined)
 skrresults.com##+js(trusted-set, document.activeElement, { "value": {"tagName": "IFRAME" }}, runAt, 2)
 skrresults.com##+js(trusted-click-element, '31000, .VerifyBtn, 100, .NextBtn, 33000')
 skrresults.com,gplinks.*,get2.in##+js(rpnt, script, intentUrl;, destination;)
-||tracki.click/ads/js/embed.js$script
 gplinks.*##a.exclude-pop.smartlink, .exclude-pop.quiz-container, #PlayQuiz, #quiz-frame, .exclude-popad
 gplinks.*##+js(set, blurred, false)
 gplinks.*##+js(aopr, clickCount)
@@ -6292,21 +6292,18 @@ blog.disheye.com###gourl:others()
 amanguides.com,highkeyfinance.com##+js(rmnt, script, deblocker)
 *$script,redirect-rule=noopjs,domain=cuttty.com|exeygo.com
 @@*$ghide,domain=cuttty.com|exeygo.com
-@@||vhit.io/scripts/vhit.js$script,domain=cuttty.com|exeygo.com
-@@*$xhr,domain=exeygo.com,to=adservice.google.com|as.casalemedia.com|track.adform.net|fastlane.rubiconproject.com|static.criteo.net|cdn.taboola.com|widgets.outbrain.com|b.scorecardresearch.com|sads.adsboosters.xyz|scripts.cleverwebserver.com|orbsdiacle.com|kk.vaudona.com
-@@||centratag.com/api/ads$xhr,domain=exeygo.com
+@@||centratag.com^$xhr,domain=cuttty.com|exeygo.com
 cuttty.com,exeygo.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
 cuttty.com,exeygo.com##+js(set, blurred, false)
 cuttty.com,exeygo.com##+js(aeld, DOMContentLoaded, history.go)
 cuttty.com,exeygo.com##+js(nostif, offsetHeight)
 cuttty.com,exeygo.com##+js(aopr, app_vars.please_disable_adblock)
-cuttty.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
 cuttty.com,exeygo.com##+js(set, vhit.detectAdblock, falseFunc)
-cuttty.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*centratag\.com)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
+cuttty.com,exeygo.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
 ||datadropspot.pro^$all
 *$script,redirect-rule=noopjs,domain=upfilesgo.com|upfiles-urls.com
 @@*$ghide,domain=upfilesgo.com|upfiles-urls.com
-@@||vhit.io/scripts/vhit.js$script,domain=upfilesgo.com|upfiles-urls.com
+@@||centratag.com^$xhr,domain=upfilesgo.com|upfiles-urls.com
 upfilesgo.com,upfiles-urls.com##fieldset, .faqs, footer, .features
 upfilesgo.com,upfiles-urls.com##.content:has(h2)
 upfilesgo.com,upfiles-urls.com##+js(aeld, DOMContentLoaded, history.go)
@@ -6314,10 +6311,8 @@ upfilesgo.com,upfiles-urls.com##+js(aeld, click, shouldOpenPopUp)
 upfilesgo.com,upfiles-urls.com##+js(set, blurred, false)
 upfilesgo.com,upfiles-urls.com##+js(aeld, /blur|focus/)
 upfilesgo.com,upfiles-urls.com##+js(trusted-set, document.visibilityState, json:"visible")
-upfilesgo.com,upfiles-urls.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
-upfilesgo.com,upfiles-urls.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*centratag\.com)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
-upfilesgo.com,upfiles-urls.com##+js(set, vhit.detectAdblock, noopFunc)
-||centratag.com^
+upfilesgo.com,upfiles-urls.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
+upfilesgo.com,upfiles-urls.com##+js(set, vhit.detectAdblock, falseFunc)
 rentry.co##article:has(#download-your-archive-file)
 ||sharecube.pro^$all
 ||flyshare.cfd^$all
