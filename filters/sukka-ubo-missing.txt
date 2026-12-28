@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 28 Dec 2026 16:45:47 GMT
+! Last modified: Mon, 28 Dec 2026 20:49:48 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.14
+!   - Version: 2.1.19.17
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -94369,6 +94369,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||pa.cdn.uis.awsstatic.com^
 ||monitoring.senpai.house^
@@ -124569,6 +124570,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||pixhost.cc/*/|$script
 ||fincutmen.com/monitoring|
 ||trueprivacy.io/cdn-cgi/trace
 ||sourceforge.net/software/visit?
