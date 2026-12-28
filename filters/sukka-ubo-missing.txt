@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 28 Dec 2026 02:11:26 GMT
+! Last modified: Mon, 28 Dec 2026 09:53:02 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.7
+!   - Version: 2.1.19.10
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -220,6 +220,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||px.brandsystem.group^
 ||npmcache.com^
 ||tracker-ec-force.com^
 ||g4blin.ru^
@@ -2743,13 +2744,13 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||geobytes.com^$3p
 ||geocompteur.com^$3p
 ||geocontatore.com^$3p
+||georiot.com^$3p
 ||getbackstory.com^$3p
 ||getclicky.com^
 ||getconversion.net^$3p
 ||getsmartcontent.com^$3p
 ||gez.io^$3p
 ||gezaehlt.de^$3p
-||gezinti.com^$3p
 ||gixmo.dk^$3p
 ||glbtracker.com^$3p
 ||globase.com^$3p
@@ -93086,6 +93087,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||evt.uchi.ru^
 ||pa.cdn.uis.awsstatic.com^
 ||monitoring.senpai.house^
 ||px.washingtonpost.com^
@@ -122138,6 +122140,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||fincutmen.com/monitoring|
 ||trueprivacy.io/cdn-cgi/trace
 ||sourceforge.net/software/visit?
 ||gtahub.st/_r/api/track|
@@ -122293,7 +122296,6 @@ school.yangcongxueyuan.com##+js(set-constant, OnionWebMonitor.run, noopFunc)
 ||api.community.fox.com/*/metrics
 ||api.community.fox.com/*/analytics/events
 ||loki-ingest.fox.com/loki/api/v1/push
-||components2.corriereobjects.it/rcs_tag-manager/v*/index.min.js
 ||krepsinis.net/gtgmetrics/
 ||liderlamp.pl/mx7v2/
 woman.mynavi.jp##+js(remove-node-text, script, am_FPID)
@@ -127667,6 +127669,9 @@ dreamprogs.net##td[width="88"][height="31"]
 ||ztat.net/*/webtrekk.min.js^
 ||google.com/log?$redirect=noop.txt,image,media,subdocument,stylesheet,script,xhr,other
 ||yandex.ru/clck/click|
+||components2.corriereobjects.it/rcs_tag-manager/v*/index.min.js
+corriere.it##+js(set-constant, trackSocials, noopFunc)
+corriere.it##+js(set-constant, trackCustomEvent, noopFunc)
 ||zeelool.com/*-metrics/
 zeelool.com##+js(no-xhr-if, metrics/collect)
 zeelool.com##+js(prevent-fetch, metrics/collect)
@@ -128849,6 +128854,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=fincutmen.com
 geiriadur.ac.uk##+js(set-constant, get_fingerprint, noopFunc)
 @@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~3p
