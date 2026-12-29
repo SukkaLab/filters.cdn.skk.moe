@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Mon, 28 Dec 2026 23:48:52 GMT
+! Last modified: Tue, 29 Dec 2026 01:58:44 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Mon, 28 Dec 2026 19:31:02 +0000
+!   - Last modified: Tue, 29 Dec 2026 00:46:36 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Mon, 28 Dec 2026 07:09:32 +0000
@@ -17,10 +17,10 @@
 !   - Last modified: Sat, 26 Dec 2026 07:06:13 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
-!   - Last modified: Mon, 28 Dec 2026 15:24:33 +0000
+!   - Last modified: Mon, 28 Dec 2026 23:25:43 +0000
 ! * uBlock filters – Quick fixes
 !   - URL: https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
-!   - Last modified: Mon, 28 Dec 2026 18:37:23 +0000
+!   - Last modified: Mon, 28 Dec 2026 22:51:36 +0000
 ! * uBlock filters – Experimental
 !   - URL: https://ublockorigin.pages.dev/filters/experimental.min.txt
 !   - Last modified: Wed, 23 Dec 2026 05:34:52 +0000
@@ -6293,13 +6293,14 @@ amanguides.com,highkeyfinance.com##+js(rmnt, script, deblocker)
 *$script,redirect-rule=noopjs,domain=cuttty.com|exeygo.com
 @@*$ghide,domain=cuttty.com|exeygo.com
 @@||centratag.com^$xhr,domain=cuttty.com|exeygo.com
+@@*$xhr,domain=exeygo.com,to=adservice.google.com|as.casalemedia.com|track.adform.net|fastlane.rubiconproject.com|static.criteo.net|cdn.taboola.com|widgets.outbrain.com|b.scorecardresearch.com|sads.adsboosters.xyz|scripts.cleverwebserver.com|dampedvisored.com|orbsdiacle.com|kk.vaudona.com
 cuttty.com,exeygo.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
 cuttty.com,exeygo.com##+js(set, blurred, false)
 cuttty.com,exeygo.com##+js(aeld, DOMContentLoaded, history.go)
 cuttty.com,exeygo.com##+js(nostif, offsetHeight)
 cuttty.com,exeygo.com##+js(aopr, app_vars.please_disable_adblock)
-cuttty.com,exeygo.com##+js(set, vhit.detectAdblock, falseFunc)
-cuttty.com,exeygo.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
+cuttty.com##+js(set, vhit.detectAdblock, falseFunc)
+cuttty.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
 ||datadropspot.pro^$all
 *$script,redirect-rule=noopjs,domain=upfilesgo.com|upfiles-urls.com
 @@*$ghide,domain=upfilesgo.com|upfiles-urls.com
@@ -7236,7 +7237,8 @@ pahe.ink##+js(aeld, click, /isTrusted|defaultPrevented|ctrlKey|metaKey|shiftKey|
 pahe.ink##^script:not([src]):min-text-length(5000)
 pahe.ink##^script[data-no-optimize]
 pahe.ink##^script:not([src], [type$="json"], [type="speculationrules"]):min-text-length(200):not(:has-text(/^\s*(?:var (?:PT_CV_PUBLIC|tie) = \{[^()]*\};[^()]*$|\( \( dropdownId \) => \{[\s\S]{600,900}$|\(\(\)=>\{'use strict';let loaded=!1,scrolled=[\s\S]{900,1200}$)/))
-pahe.ink##^style:min-text-length(200):not(:has-text(/^\s*(?:\/\*\s*\* Custom CSS for Pahe|\/\*! This file is auto-generated \*\/\s*\.wp-|\.h-captcha\{|:root\{--wp-|body\{\s*font-family:|img\.wp-smiley)/))
+pahe.ink##^style[media*="("]
+pahe.ink##^style:not(:has-text(/^\s*(?:\/\*\s*\* Custom CSS for Pahe|\/\*! This file is auto-generated \*\/\s*\.wp-|\.h-captcha\{|:root\{--wp-|body\{\s*font-family:|img\.wp-smiley|\.(?:entry|post-inner) (?:ul)?\.tabs-nav ?\+ ?(?:div)?\.pane|\.fluid-width-video-wrapper\{|img:is\(\[sizes)/))
 pahe.ink##^style:has-text(/border-image|animation:[^;}]*\b(?:backwards|both)\b|\/wp-content\/uploads\/|\\(?:0000[4-7][0-9a-f]|0{0,3}[4-7][0-9a-f](?![0-9a-f]))/i)
 /^https?:\/\/pahe\.ink\/[0-9a-f]{5,12}\/[0-9a-f]{5,12}-[a-z]/$script
 /^https:\/\/pahe\.ink\/(?![^?#]*\.m?js(?:[?#]|$))[^?#]+$/$script,1p,domain=pahe.ink
@@ -7260,7 +7262,7 @@ pahe.ink##+js(set, Event.prototype.isTrusted, false)
 pahe.ink##+js(rmnt, script, /pushState[\s\S]+popstate/)
 pahe.ink##+js(aeld, popstate)
 pahe.ink##+js(set, history.pushState, noopFunc)
-/^https:\/\/pahe\.ink\/(?!cdn-cgi\/|wp-content\/(?:plugins\/(?:content-views-query-and-display-post-page\/public\/assets\/js\/cv|pt-content-views-pro\/public\/assets\/js\/cvpro|hcaptcha-for-forms-and-more\/assets\/js\/apps\/hcaptcha)(?:\.min)?\.js(?:\?|$)|themes\/sahifa\/js\/(?:html5|ilightbox\.packed|selectivizr-min|tabs\.min|tie-scripts)\.js)|wp-includes\/js\/(?:jquery\/jquery(?:-migrate)?|comment-reply|wp-emoji-release|dist\/(?:hooks|i18n))(?:\.min)?\.js)/$script,1p,domain=pahe.ink
+/^https:\/\/pahe\.ink\/(?!cdn-cgi\/|wp-content\/(?:plugins\/(?:content-views-query-and-display-post-page\/public\/assets\/js\/cv|pt-content-views-pro\/public\/assets\/js\/cvpro|hcaptcha-for-forms-and-more\/assets\/js\/apps\/hcaptcha)|themes\/sahifa\/js\/(?:html5|ilightbox\.packed|selectivizr-min|tabs|tie-scripts))(?:\.min)?\.js(?:\?|$)|wp-includes\/js\/(?:jquery\/jquery(?:-migrate)?|comment-reply|wp-emoji-release|dist\/(?:hooks|i18n))(?:\.min)?\.js(?:\?|$))/$script,1p,domain=pahe.ink
 /^https:\/\/pahe\.ink\/wp-(?:content|includes)\/(?:[^\/?#]+\/)*[^\/.?#]+$/$popup,domain=pahe.ink
 pahe.ink##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore)
 pahe.ink##+js(trusted-suppress-native-method, MouseEvent, /^click$/, abort)
@@ -7268,6 +7270,7 @@ pahe.ink##+js(trusted-override-element-method, HTMLElement.prototype.click, a[ta
 pahe.ink##+js(rmnt, script, /^[\s\S]{5000}/)
 pahe.ink##+js(rmnt, script, /^(?!\s*(?:\{"(?:@context|prefetch|baseUrl)":|var (?:PT_CV_PUBLIC|tie) = \{|\( \( dropdownId \) => \{|\(\(\)=>\{'use strict';let loaded=!1\,scrolled=))[\s\S]{200}/)
 pahe.ink##+js(rmnt, style, /border-image|animation:[^;}]*\b(?:backwards|both)\b|\/wp-content\/uploads\/|\\(?:0000[4-7][0-9a-f]|0{0\,3}[4-7][0-9a-f](?![0-9a-f]))/i)
+pahe.ink##+js(rmnt, style, /^(?!\s*(?:\/\*\s*\* Custom CSS for Pahe|\/\*! This file is auto-generated \*\/\s*\.wp-|\.h-captcha\{|:root\{--wp-|body\{\s*font-family:|img\.wp-smiley|\.(?:entry|post-inner) (?:ul)?\.tabs-nav ?\+ ?(?:div)?\.pane|\.fluid-width-video-wrapper\{|img:is\(\[sizes))[\s\S]/)
 pahe.ink##:is(#main-content, #main-content :is(.container, .content, .entry, .post-inner, .post-listing, .recent-blog, .item-list, .box, .timeline, .timeline li, .pt-cv-wrapper, .pt-cv-view, .pt-cv-page, .pt-cv-content-item)):style(border-image: none !important; background-image: none !important;)
 pahe.ink##*:not(.h-captcha)::before:style(background-image: none !important; border-image: none !important;)
 pahe.ink##*::after:style(background-image: none !important; border-image: none !important;)
@@ -7289,6 +7292,8 @@ intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||ardance.org^$all
 ||full-measure.org^$all
 ||tryedesign.com^$all
+||apiguinee.org^
+||redirectthisclick.buzz^
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nowoif)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-fetch-if, googlesyndication)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-xhr-if, /pagead2\.googlesyndication\.com|inklinkor\.com/)
@@ -8904,7 +8909,7 @@ prydwen.gg##+js(json-prune-fetch-response, ads, , propsToMatch, /runtime-config)
 prydwen.gg##div.custom-banner-header
 tmz.com##+js(rmnt, script, loadAdmiralJs)
 whatismyip.com##+js(set, __disableAds, true)
-13wham.com,komonews.com,kutv.com,wcyb.com,weartv.com,wlos.com,wpgh53.com##+js(rpnt, script, '/admiral-initializer\\",\\"children\\":\\"[^"]+\\"/', 'admiral-initializer\",\"children\":\"\"')
+13wham.com,katu.com,komonews.com,kutv.com,wcyb.com,weartv.com,wlos.com,wpgh53.com##+js(rpnt, script, '/admiral-initializer\\",\\"children\\":\\"[^"]+\\"/', 'admiral-initializer\",\"children\":\"\"')
 komonews.com###deeper-dive-container-0
 komonews.com##.TaboolaHomepageFeed_taboolaWrapper__dtrdt
 komonews.com##[data-slot-label^="DisplayAd"]
@@ -24049,6 +24054,7 @@ seen.st##+js(acs, document.querySelectorAll, popMagic)
 seen.st##+js(aeld, , loadStartAds)
 seen.st##+js(json-prune, ads banners extra gate smartlink)
 traingon.org##+js(rmnt, script, .offsetWidth)
+bevolt.com##+js(acs, fetch, __purposefulCheck)
 ! uBlock filters – Badware risks https://ublockorigin.pages.dev/filters/badware.min.txt
 ||flexytalk.net^
 ||vlc.de^$doc
@@ -33188,7 +33194,7 @@ firstinspires.org##+js(set, googleAnalytics, noopFunc)
 ||dmt.fidelity.com/prod/meas/$badfilter
 @@||tili.sanoma.fi^$cname
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=thegatewaypundit.com
-economictimes.indiatimes.com##+js(set-cookie, _grx, none, /, dontOverwrite, 1)
+epaper.indiatimes.com,m.economictimes.com,economictimes.indiatimes.com##+js(set-cookie, _grx, none, /, dontOverwrite, 1)
 ! uBlock filters – Quick fixes https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
 @@||hb.vntsm.com/v4/live/vms/sites/aternos.org/index.js$script,domain=aternos.org
 @@||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,domain=aternos.org
@@ -33546,7 +33552,8 @@ socialxup.com##p:has(a[href*="xdepot.link"])
 ||if.chrismtilbury.com^$important,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#.td-post-template-default.td-container, .banner-inner
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#a[href][target="_blank"]
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.banner-inner, a[href][target="_blank"]:style(position: absolute !important; left: -9999px !important;)
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##a[href][target="_blank"]:style(visibility: hidden !important;)
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(spoof-css, a[href][target="_blank"], visibility, visible)
 @@||pagead2.googlesyndication.com^$xhr,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(no-fetch-if, googlesyndication)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(set, blurred, false)
@@ -33569,24 +33576,31 @@ linegee.net,teknoasian.com##+js(set, navigator.userActivation.isActive, false)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/)
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
+pahe.plus#@#+js(aeld, , _0x)
 pahe.plus##+js(rpnt, script, /\"Got it\!\"\}\;.*/s, "Got it!"};)
 ||pahe.plus^$doc,replace=/("cookie_button":"Got it!"\};)[\s\S]{3000\,}?(\/\* \]\]> \*\/)/\$1\$2/
+||pahe.plus/js/gallery-fields.js$script,1p,important
+||pahe.plus/js/footer-touch.js$script,1p,important
 pahe.plus##^script:has-text(button.btn-captcha)
 pahe.plus##+js(rmnt, script, button.btn-captcha)
+pahe.plus##^body:has(#link-view) > :has(form button):not(:has(#link-view, header, footer))
+pahe.plus##body *:not(#cookie-pop, iframe, :has(iframe)):matches-css(position: fixed)
+pahe.plus##+js(rmnt, script, /javascript:|self\,document|void function/)
+pahe.plus##^script[data-cfasync="false"]:not([src])
 intercelestial.com##+js(set, HTMLButtonElement.prototype.__o1, 1)
 intercelestial.com,pahe.plus##^script:has-text(/^[\s\S]{60000}/)
 intercelestial.com,pahe.plus##+js(rmnt, script, /^[\s\S]{60000}/)
 intercelestial.com##+js(ra, style, body, stay)
 intercelestial.com,pahe.plus##+js(rmnt, script, /getOwnPropertyNames[\s\S]+ReferenceError/)
 intercelestial.com##^body:has(#header) > :has(button[formmethod]):not(:has(#header))
-pahe.plus##^body:has(#link-view) > :has(form button):not(:has(#link-view, header, footer))
 intercelestial.com##body:has(#header) *:not(#close-sidebar-nav, #sidebar-nav, .penci-go-to-top-floating, iframe, :has(iframe)):matches-css(position: fixed)
-pahe.plus##body *:not(#cookie-pop, iframe, :has(iframe)):matches-css(position: fixed)
 intercelestial.com,pahe.plus##^style:has-text(/animation:[^;}]*\b(?:backwards|both)\b/)
 intercelestial.com,pahe.plus##+js(rmnt, style, /animation:[^;}]*\b(?:backwards|both)\b/)
-intercelestial.com,pahe.plus##*::before:style(background-image: none !important;border-image: none !important; border-image-source: none !important;)
-intercelestial.com,pahe.plus##*::after:style(background-image: none !important;border-image: none !important; border-image-source: none !important;)
-intercelestial.com,pahe.plus##*:not(nav, [style*="background"]):style(background-image: none !important;border-image: none !important; border-image-source: none !important;)
+intercelestial.com,pahe.plus##*::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com,pahe.plus##*::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com,pahe.plus##*:not(nav, [style*="background"]):style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com,pahe.plus##html > *:not(body)
+intercelestial.com,pahe.plus##a[href^="about:"]
 intercelestial.com##.alignleft.wp-caption:has(.myButton):style(display: block !important;)
 *$popup,domain=intercelestial.com|pahe.plus
 pahe.plus##^meta[name]
@@ -33594,7 +33608,7 @@ pahe.plus##^template
 pahe.plus##^:xpath('//*[@*[starts-with(name(),"on") and string-length()>700]]')
 pahe.plus##+js(rmnt, style, /"[\w\,-]{80\,}"/)
 pahe.plus##+js(rmnt, style, /(voice-family|hyphenate-character|font-feature-settings|font-variation-settings|list-style-type|speak-as|text-emphasis|will-change|content):\"[^:]{100\,150}/s)
-intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others
+intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others()
 pahe.plus##body *:has(a[href^="/"]):matches-css(position: fixed)
 pahe.plus##body *:has(a[href]):matches-css(z-index: /^1\d{9}$/)
 pahe.plus##+js(aopw, HTMLAnchorElement.prototype.target)

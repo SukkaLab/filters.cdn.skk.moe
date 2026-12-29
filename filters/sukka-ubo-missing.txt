@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 28 Dec 2026 23:48:52 GMT
+! Last modified: Tue, 29 Dec 2026 01:58:44 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.19
+!   - Version: 2.1.19.20
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -33511,12 +33511,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||trk.agency^
 ||treker.fun^
 ||1.ccm-trk.com^
-||1.tracktrack.org^
-||2.tracktrack.org^
-||4.tracktrack.org^
-||5.tracktrack.org^
-||6.tracktrack.org^
-||7.tracktrack.org^
 ||a1.americasavingsexperts.com^
 ||a2.americasavingsexperts.com^
 ||a3.americasavingsexperts.com^
@@ -34639,7 +34633,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||woof.petsylabs.com^
 ||woof.psi-lekarna.cz^
 ||woof.psia-apteka.com^
-||www.tracktrack.org^
 ||your.track.oldamericanbroker.com^
 ||zk.atarsuccess.com.au^
 ||a.dailybalanceguide.store^
@@ -69291,6 +69284,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.gtm.zgummy.com.br^
 ||load.gtm.zikagent.ai^
 ||load.gtm.zisla.com^
+||load.gtm.zutrix.com^
 ||load.gtm1.ecu.edu.au^
 ||load.gtm2.beecorp.com.br^
 ||load.gtm2.ecu.edu.au^
