@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Tue, 29 Dec 2026 15:04:33 GMT
+! Last modified: Tue, 29 Dec 2026 18:02:51 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.25
+!   - Version: 2.1.19.28
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -94364,6 +94364,13 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||trk2.peatix.com^
+||gif.mb.softbank.jp^
+||kuronekoyamato.webcas.net^
+||ml7.baitoru.com^
+||auth.rainbet.com^
+||auth.rbg.gg^
+||metrics.rbg.gg^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||pa.cdn.uis.awsstatic.com^
@@ -130252,6 +130259,8 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||event.ssp.taxssp.com^
+||tra-*.free-reels.com^
 ||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||evt.red-conversion.com^
@@ -131283,6 +131292,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||googletagmanager.com/gtm.js$domain=colorful.futabanet.jp
 @@||googletagmanager.com/gtm.js$domain=heraldo.es
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=fincutmen.com
 geiriadur.ac.uk##+js(set-constant, get_fingerprint, noopFunc)
