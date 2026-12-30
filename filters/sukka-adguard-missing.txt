@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Tue, 29 Dec 2026 23:46:06 GMT
+! Last modified: Wed, 30 Dec 2026 02:45:00 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,10 +8,10 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Tue, 29 Dec 2026 15:05:45 +0000
+!   - Last modified: Tue, 29 Dec 2026 22:45:31 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
-!   - Last modified: Tue, 29 Dec 2026 13:06:44 +0000
+!   - Last modified: Wed, 30 Dec 2026 01:25:55 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
 !   - Last modified: Sat, 26 Dec 2026 07:06:13 +0000
@@ -20,7 +20,7 @@
 !   - Last modified: Mon, 28 Dec 2026 23:25:43 +0000
 ! * uBlock filters – Quick fixes
 !   - URL: https://ublockorigin.pages.dev/filters/quick-fixes.min.txt
-!   - Last modified: Tue, 29 Dec 2026 14:02:13 +0000
+!   - Last modified: Tue, 29 Dec 2026 22:10:01 +0000
 ! * uBlock filters – Experimental
 !   - URL: https://ublockorigin.pages.dev/filters/experimental.min.txt
 !   - Last modified: Wed, 23 Dec 2026 05:34:52 +0000
@@ -7247,6 +7247,12 @@ pahe.ink##^style:has-text(/border-image|animation:[^;}]*\b(?:backwards|both)\b|\
 /^https?:\/\/[^\/]+\/[g-z][0-9a-z]{11}\/[a-z]+\/(?:helpers[-_])?[0-9a-f]{10}[-_]/$script,domain=pahe.plus|pahe.ink
 /^https?:\/\/[^\/]+\/[g-z][0-9a-z]{11}\/[0-9a-f]{10}(?:\.js)?$/$popup,frame,domain=pahe.plus|pahe.ink
 /^https?:\/\/refpa\d+\.com\//$all
+/^https:\/\/(?!pahe\.ink\/(?:cdn-cgi\/|wp-content\/(?:plugins\/(?:content-views-query-and-display-post-page\/public\/assets\/js\/cv|pt-content-views-pro\/public\/assets\/js\/cvpro|hcaptcha-for-forms-and-more\/assets\/js\/apps\/hcaptcha)|themes\/sahifa\/js\/(?:html5|ilightbox\.packed|selectivizr-min|tabs|tie-scripts))(?:\.min)?\.js(?:\?|$)|wp-includes\/js\/(?:jquery\/jquery(?:-migrate)?|comment-reply|wp-emoji-release|dist\/(?:hooks|i18n))(?:\.min)?\.js(?:\?|$)))/$script,xhr,1p,domain=pahe.ink
+||pahe.ink/wp-content/uploads/2016/11/0e61de10b720150d63e4b6a71e9cb918_webp_75-165x253.jpg
+||pahe.ink/wp-content/uploads/2020/10/2113ac007ea8c8c363e4b6a71e9cb918_jpg_75-165x253.jpg
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2019/07/63e4b6a71e9cb918f8354216bbba819f_jpg_75-165x253.jpg
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2020/07/0279bc17f93543a963e4b6a71e9cb918_webp_75-165x253.jpg
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2016/03/d86f072ac6b0af2763e4b6a71e9cb918_jpg_75-165x253.jpg
 pahe.ink##+js(rmnt, script, /charCodeAt\(i\)\s*-\s*1\s*-\s*i\s*%\s*3/)
 pahe.ink##+js(aeld, , (ev))
 pahe.ink##+js(aeld, click, run(e))
@@ -7301,6 +7307,7 @@ intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||redirectthisclick.buzz^
 ||accountut.com^
 ||demper.org^
+||arwf.org^
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nowoif)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-fetch-if, googlesyndication)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-xhr-if, /pagead2\.googlesyndication\.com|inklinkor\.com/)
@@ -10286,6 +10293,7 @@ vnexpress.net##.wrap-hd-adblock
 truyenqq.com.vn##+js(aeld, click, localStorage)
 /^https:\/\/[a-z0-9]{6,10}\.[a-z]{2,3}\/js\d?\/noadblocker\.js(?:\?v=\d)?$/$script,1p,match-case
 /^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]?[a-z0-9]?[a-z0-9]?[a-z0-9]?\.[a-z][a-z][a-z]?\/js[0-9]?\/noadblocker\.js(\?v=[0-9])?$/$script,1p,match-case
+fcportables.com,filecatchers.com##+js(rmnt, script, /\`d\`/)
 *$script,redirect-rule=noopjs,domain=arcai.com
 arcai.com##+js(set, pubAdsService, trueFunc)
 @@||doubleclick.net^$script,xhr,domain=arcai.com
@@ -28797,6 +28805,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||villagernewsmod.net^$doc
 ||cdburnerxp.com^$doc
 ||vid.comvid.website^$all
+||sbs-files.site^$all
 ! uBlock filters – Privacy https://ublockorigin.pages.dev/filters/privacy.min.txt
 ||google-analytics.com/analytics.js$script,xhr,redirect=google-analytics_analytics.js:5
 ||google-analytics.com/cx/api.js$script,redirect=google-analytics.com/cx/api.js:5
@@ -33602,6 +33611,7 @@ socialxup.com##p:has(a[href*="xdepot.link"])
 @@/^https:\/\/[^\/]+\/[^?]/$frame,xhr,3p,domain=intercelestial.com|pahe.plus
 @@*$script,image,xhr,frame,css,other,1p,domain=intercelestial.com|pahe.plus
 @@||fp.antiadblockcore.com^$~doc,~popup,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
+@@*$image,1p,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@||h8ww9.clksz.com^
 @@||zmfcxr.srnky.com^
 /\/\d{1,2}\/[a-f0-9]{32}$/$3p,important,domain=intercelestial.com|pahe.plus
@@ -33611,10 +33621,10 @@ socialxup.com##p:has(a[href*="xdepot.link"])
 *$image,1p,redirect-rule=32x32.png,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||googletagmanager.com/gtag/js?$important,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||if.chrismtilbury.com^$important,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##a[href][target="_blank"]:style(visibility: hidden)
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.getComputedStyle)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#.td-post-template-default.td-container, .banner-inner
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#a[href][target="_blank"]
-/webroot/rvpaste728.png$image,1p,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
-/webroot/modern_theme/img/$image,1p,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 @@||pagead2.googlesyndication.com^$xhr,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(no-fetch-if, googlesyndication)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(set, blurred, false)
@@ -33625,12 +33635,11 @@ aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, /dd133\.co
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(aeld, DOMContentLoaded, please_disable_adblock)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##^script:has-text(;break;case)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, ;break;case)
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com,intercelestial.com,pahe.plus##+js(disable-newtab-links)
-pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
+intercelestial.com,pahe.plus##+js(disable-newtab-links)
 pahe.plus##+js(set, blurred, false)
 intercelestial.com,pahe.plus##+js(set, onclick, null)
 intercelestial.com,pahe.plus##+js(set, onmousedown, null)
-linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
+linegee.net,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
 linegee.net,teknoasian.com##+js(nowoif)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##body[class][style*="overflow:"]:shadow(div[id])
@@ -33638,7 +33647,6 @@ linegee.net,teknoasian.com##+js(set, navigator.userActivation.isActive, false)
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/)
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
-pahe.plus#@#+js(aeld, , _0x)
 pahe.plus##+js(rpnt, script, /\"Got it\!\"\}\;.*/s, "Got it!"};)
 ||pahe.plus^$doc,replace=/("cookie_button":"Got it!"\};)[\s\S]{3000\,}?(\/\* \]\]> \*\/)/\$1\$2/
 ||pahe.plus/cloud_theme/build/js/script-$xhr,important,domain=pahe.plus
@@ -33646,32 +33654,48 @@ pahe.plus##+js(rpnt, script, /\"Got it\!\"\}\;.*/s, "Got it!"};)
 pahe.plus##^script:has-text(button.btn-captcha)
 pahe.plus##+js(rmnt, script, button.btn-captcha)
 pahe.plus##^body:has(#link-view) > :has(form button):not(:has(#link-view, header, footer))
-pahe.plus##body *:not(#cookie-pop, iframe, :has(iframe)):matches-css(position: fixed)
 pahe.plus##+js(rmnt, script, /javascript:|self\,document|void function/)
 pahe.plus##^script[data-cfasync="false"]:not([src])
+pahe.plus#@#+js(aeld, , _0x)
+pahe.plus#@#html > iframe[style^="display:"]:not([src]):remove()
+pahe.plus#@#^script:has-text('{delete window[')
+pahe.plus#@#+js(abort-on-property-write, HTMLAnchorElement.prototype.target)
+pahe.plus#@#+js(trusted-suppress-native-method, Element.prototype.setAttribute, /^[Tt][Aa][Rr][Gg][Ee][Tt]$/, abort)
+intercelestial.com#@#a[target="_blank"][style*="position"][rel]
+intercelestial.com#@#+js(abort-on-property-write, onmousedown)
+intercelestial.com#@#+js(abort-on-property-write, onclick)
 intercelestial.com##+js(set, HTMLButtonElement.prototype.__o1, 1)
-intercelestial.com,pahe.plus##^script:has-text(/^[\s\S]{60000}/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /^[\s\S]{60000}/)
 intercelestial.com##+js(ra, style, body, stay)
 intercelestial.com,pahe.plus##+js(rmnt, script, /getOwnPropertyNames[\s\S]+ReferenceError/)
 intercelestial.com##^body:has(#header) > :has(button[formmethod]):not(:has(#header))
-intercelestial.com##body:has(#header) *:not(#close-sidebar-nav, #sidebar-nav, .penci-go-to-top-floating, iframe, :has(iframe)):matches-css(position: fixed)
 intercelestial.com,pahe.plus##^style:has-text(/animation:[^;}]*\b(?:backwards|both)\b/)
 intercelestial.com,pahe.plus##+js(rmnt, style, /animation:[^;}]*\b(?:backwards|both)\b/)
-intercelestial.com,pahe.plus##*::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
-intercelestial.com,pahe.plus##*::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
-intercelestial.com,pahe.plus##*:not(nav, [style*="background"]):style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
-intercelestial.com,pahe.plus##html > *:not(body)
-intercelestial.com##body > *:not(#soledad_wrapper)
-intercelestial.com##a
+pahe.plus##*::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+pahe.plus##*::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+pahe.plus##*:not(nav, [style*="background"]):style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com##a[href^="https://ardance.org/"]
+intercelestial.com##div:has(> a[href^="https://ardance.org/"]:only-child)
+intercelestial.com##.penci-header-wrap > div:has(a[target="_blank"])
+intercelestial.com##.penci-header-wrap > center::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com##.penci-header-wrap > center::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###xxc:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###xxc::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###xxc::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###penci-post-entry-inner > center:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###penci-post-entry-inner > center::before:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com###penci-post-entry-inner > center::after:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
+intercelestial.com##.penci-header-wrap > center:style(background-image: none !important; border-image: none !important; border-image-source: none !important; content: none !important; list-style: none !important;)
 intercelestial.com##.alignleft.wp-caption:has(.myButton):style(display: block !important;)
+intercelestial.com###soledad_wrapper > :is(.penci-home-popular-posts, .container.penci_sidebar)
+intercelestial.com###penci-post-entry-inner > *:not(center)
+intercelestial.com###xxc > div:has(a)
+intercelestial.com###main > .theiaStickySidebar > .post > .container-single
 *$popup,domain=intercelestial.com|pahe.plus
 pahe.plus##^meta[name]
 pahe.plus##^template
 pahe.plus##^:xpath('//*[@*[starts-with(name(),"on") and string-length()>700]]')
 pahe.plus##+js(rmnt, style, /"[\w\,-]{80\,}"/)
 pahe.plus##+js(rmnt, style, /(voice-family|hyphenate-character|font-feature-settings|font-variation-settings|list-style-type|speak-as|text-emphasis|will-change|content):\"[^:]{100\,150}/s)
-intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others()
 pahe.plus##body *:has(a[href^="/"]):matches-css(position: fixed)
 pahe.plus##body *:has(a[href]):matches-css(z-index: /^1\d{9}$/)
 pahe.plus##+js(aopw, HTMLAnchorElement.prototype.target)
