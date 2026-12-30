@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 30 Dec 2026 02:45:00 GMT
+! Last modified: Wed, 30 Dec 2026 09:24:08 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.31
+!   - Version: 2.1.19.34
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -124572,6 +124572,9 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+gadgetsnow.indiatimes.com##div[data-socialwidgetstartmsid] > div[class]:not([id]) > div:has(> .wdt-taboola)
+||duetdisplay.com/api/track-landing-view?
+||duetdisplay.com/js/landing-analytics.js
 ||capi.connatix.com/metrics/$important
 ||ins.connatix.com/*/insights$important
 ||lightning-recommend.io/api/*/tracking/
