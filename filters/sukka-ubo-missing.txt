@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 31 Dec 2026 14:36:33 GMT
+! Last modified: Thu, 31 Dec 2026 17:55:31 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.49
+!   - Version: 2.1.19.52
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -737,7 +737,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||profile-api.amplitude.com^
 ||analytics.muses.org^
 ||smb-ecommerce-upsell.rokt.com^
-||trueprofit.io^$3p
+||svc.trueprofit.io^$3p
 ||t.tnafpt.com^
 ||getmetrical.com^
 ||trt-scripts.usedrop.io^
@@ -2698,7 +2698,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||forkcdn.com^$3p
 ||formalyzer.com^$3p
 ||formisimo.com^$3p
-||forter.com^$3p
 ||foundry42.com^$3p
 ||fout.jp^
 ||fpctraffic2.com^$3p
@@ -124582,6 +124581,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||api.agrd-tm.com/api/v*/event|
 ||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
