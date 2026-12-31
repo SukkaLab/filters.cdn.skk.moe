@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 31 Dec 2026 02:47:55 GMT
+! Last modified: Thu, 31 Dec 2026 09:30:07 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.44
+!   - Version: 2.1.19.46
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -94371,6 +94371,13 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||auth.rainbet.com^
 ||auth.rbg.gg^
 ||metrics.rbg.gg^
+||matt.mercadolibre.com.mx^
+||melidata.mercadolibre.com^
+||melidata.mercadopago.com^
+||melidata.mercadopago.com.mx^
+||melidata.mercadoshops.com.mx^
+||melidata.metroscubicos.com.mx^
+||mssevents.mercadolibre.com.mx^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||pa.cdn.uis.awsstatic.com^
@@ -124572,6 +124579,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
 ||orcarouter.ai/api/acq/track
