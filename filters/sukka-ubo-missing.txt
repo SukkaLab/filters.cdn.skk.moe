@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 31 Dec 2026 09:30:07 GMT
+! Last modified: Thu, 31 Dec 2026 14:36:33 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.46
+!   - Version: 2.1.19.49
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -220,6 +220,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||dm.slim02.jp^
 ||analytics2.truyen-hentai.com^
 ||px.brandsystem.group^
 ||npmcache.com^
@@ -101855,6 +101856,7 @@ prd.api.bleacherreport.com^
 ||analyticsnew.overwolf.com^
 ||api-adservices.apple.com^
 ||api-analytics.rozetka.com.ua^
+||api.exc.mob.com^
 ||api.flocktory.com^
 ||apollo.plein.nl^
 ||app-analytics-*.snapchat.com^
@@ -102024,6 +102026,7 @@ prd.api.bleacherreport.com^
 ||d303e3cdddb4ded4b6ff495a7b496ed5.s3.amazonaws.com^
 ||daq0d0aotgq0f.cloudfront.net^
 ||data-collector.wefi.com^
+||data.mob.com^
 ||datacollect*.abtasty.com^
 ||dc.schibsted.io^
 ||dcs.maxthon.com^
@@ -124669,7 +124672,6 @@ getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||poolsing.eu/stat/
 ||u.aititude.app/script.js
 ||unykmultiasset.com/metricas/
-||nullpoantenna.com^$ping
 ||s.boink.website/js/pa-
 ||instabridge.com/i3ex/
 ||nerdsheaven.de/api/hinweis|
@@ -125420,6 +125422,7 @@ play.xumo.com##+js(set-local-storage-item, _xumo_ifaId, $remove$)
 ||civitai.*/api/page-view
 ||civitai.*/api/trpc/track.addView
 ||matome.xvps.jp/beacon
+||s-cdn.anthropic.com/js/s-*.js
 ||avito.ru/clickstream/events/
 ||mon.avito.ru^
 ||cdn.amplitude.com/engagement-browser/
@@ -130573,6 +130576,7 @@ dlsdk.appsflyer.com^
 ||beacons-prod.fubo.tv^
 ||events.fubo.tv^
 ||adash-emas.cn-hangzhou.aliyuncs.com^
+||dfe.mic.mob.com^
 ||dutils.com^
 ||openlog.tapapis.cn^
 ||analytics.nianticspatial.com^
@@ -130767,6 +130771,7 @@ d4?appid*type*
 ||push-api.topaz-analytics.com^
 ||analytics.wildlifestudios.com^
 ||opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io^
+||log-verify.mob.com^
 ||app-analytics-services.com^
 ||events.funnelish.com^
 ||analytics.starmakerstudios.com^
@@ -131072,6 +131077,7 @@ d4?appid*type*
 ||batchlogging*-noneu.truecaller.com^
 ||logsink.zedge.net^
 ||consent-manager-events.ogury.io^
+||api.share.mob.com^
 ||bi.manhuaren.com^
 ||sq.requestads.com^
 ||stat.meitudata.com^
