@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Thu, 31 Dec 2026 20:55:22 GMT
+! Last modified: Thu, 31 Dec 2026 23:42:48 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,13 +8,13 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Thu, 31 Dec 2026 17:00:18 +0000
+!   - Last modified: Thu, 31 Dec 2026 19:26:33 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Wed, 30 Dec 2026 15:46:38 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
-!   - Last modified: Sat, 26 Dec 2026 07:06:13 +0000
+!   - Last modified: Thu, 31 Dec 2026 19:27:47 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
 !   - Last modified: Mon, 28 Dec 2026 23:25:43 +0000
@@ -24139,6 +24139,7 @@ myhentaicomics.com##.comics-grid > li.image-blocks.item:has(> div.image-containe
 cum.st##+js(trusted-set-local-storage-item, popunderEpm3hTimestamp, $now$)
 videplay.us##+js(rmnt, script, _0x, excludes, player)
 abcfiles.cam##+js(nowoif, _blank)
+livenewsnow.com,newslive.com##+js(set, adblockDetector, noopFunc)
 ! uBlock filters – Badware risks https://ublockorigin.pages.dev/filters/badware.min.txt
 ||flexytalk.net^
 ||vlc.de^$doc
@@ -30679,6 +30680,7 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x|void function/)
 ||auth.freecode.sh/api/auth/freecode/analytics/
 /api/view$method=post,xhr,ping,domain=vidhigh-play.com|vidhigh-player.com|vidhigh-embed.com
 ||exopanda.com/js/telemetry.js
+||vli-platform.github.io/adb-analytics/
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
 ||safelinkconverter.com^$script,3p
 /adsensebase.js$script
