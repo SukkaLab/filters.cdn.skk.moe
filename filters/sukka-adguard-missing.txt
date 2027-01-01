@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in AdGuard (but exist in uBO)
-! Last modified: Fri, 01 Jan 2027 18:13:18 GMT
+! Last modified: Fri, 01 Jan 2027 21:19:50 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,13 +8,13 @@
 ! Included filters:
 ! * uBlock filters
 !   - URL: https://ublockorigin.pages.dev/filters/filters.min.txt
-!   - Last modified: Fri, 01 Jan 2027 09:11:56 +0000
+!   - Last modified: Fri, 01 Jan 2027 16:09:25 +0000
 ! * uBlock filters – Badware risks
 !   - URL: https://ublockorigin.pages.dev/filters/badware.min.txt
 !   - Last modified: Wed, 30 Dec 2026 15:46:38 +0000
 ! * uBlock filters – Privacy
 !   - URL: https://ublockorigin.pages.dev/filters/privacy.min.txt
-!   - Last modified: Thu, 31 Dec 2026 19:27:47 +0000
+!   - Last modified: Fri, 01 Jan 2027 16:10:45 +0000
 ! * uBlock filters – Unbreak
 !   - URL: https://ublockorigin.pages.dev/filters/unbreak.min.txt
 !   - Last modified: Mon, 28 Dec 2026 23:25:43 +0000
@@ -30,7 +30,7 @@
 !   - Last modified: Mon, 28 Dec 2026 19:06:15 +0000
 ! * uBlock filters – Annoyances
 !   - URL: https://ublockorigin.pages.dev/filters/annoyances.min.txt
-!   - Last modified: Tue, 29 Dec 2026 13:38:47 +0000
+!   - Last modified: Fri, 01 Jan 2027 16:11:44 +0000
 ! --------------------------------------------------------------
 ! uBlock filters https://ublockorigin.pages.dev/filters/filters.min.txt
 *_ad_$media,domain=youtube.com,3p
@@ -16978,6 +16978,10 @@ bunkr.la##+js(acs, document.createElement, click)
 /^https:\/\/[0-9]+\.b-cdn\.net\/w\.js$/$script,3p,match-case
 androidadult.com##+js(set, chp_adblock_browser, noopFunc)
 adultcomixxx.com##.adsnative
+androidadult.com##+js(rmnt, script, .offsetHeight)
+androidadult.com###vs-floating-ad
+||otakufans.net/embed/ad/
+||cdnbox8.com/renditions/v1/otakufans/embed-ads/
 ||cdnandroadu.b-cdn.net/wp-content/uploads/*_720x480_$media
 androidadult.com###slidevideo
 androidadult.com##[alt="ads"]
@@ -24150,6 +24154,8 @@ cum.st##+js(trusted-set-local-storage-item, popunderEpm3hTimestamp, $now$)
 videplay.us##+js(rmnt, script, _0x, excludes, player)
 abcfiles.cam##+js(nowoif, _blank)
 livenewsnow.com,newslive.com##+js(set, adblockDetector, noopFunc)
+speedporn.net##.spt-eov
+peeplayer.com##+js(rmnt, script, ps-aab)
 ! uBlock filters – Badware risks https://ublockorigin.pages.dev/filters/badware.min.txt
 ||flexytalk.net^
 ||vlc.de^$doc
@@ -30691,6 +30697,8 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x|void function/)
 /api/view$method=post,xhr,ping,domain=vidhigh-play.com|vidhigh-player.com|vidhigh-embed.com
 ||exopanda.com/js/telemetry.js
 ||vli-platform.github.io/adb-analytics/
+||peeplayer.com^$ping,1p
+||peeplayer.com/api/view/
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
 ||safelinkconverter.com^$script,3p
 /adsensebase.js$script
@@ -39787,3 +39795,4 @@ fastpic.org,~new.fastpic.org##+js(trusted-set-cookie, refresh, yes, 3600, , relo
 headphones.com##html > div:empty:style(display: block !important;)
 vyos.io##+js(trusted-set-local-storage-item, ad-warning-close-icon, pressed)
 zeusnews.it##+js(nostif, .innerHTML=html)
+peeplayer.com##+js(nosiif, 0x)
